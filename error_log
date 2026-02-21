@@ -1,0 +1,7 @@
+[03-Oct-2025 14:44:39 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/winshopbd/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/winshopbd/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/winshopbd/public_html/vendor/autoload.php(22): ComposerAutoloaderInit753e73c8eeef9796420facf4bfb57683::getLoader()
+#2 /home/winshopbd/public_html/index.php(34): require('/home/winshopbd...')
+#3 {main}
+  thrown in /home/winshopbd/public_html/vendor/composer/platform_check.php on line 22

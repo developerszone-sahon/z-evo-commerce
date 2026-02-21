@@ -1,0 +1,40 @@
+[28-Aug-2024 02:05:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/adorazst/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/adorazst/public_html/config/database.php on line 18
+[28-Aug-2024 10:57:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/adorazst/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/adorazst/public_html/config/database.php on line 18
+[15-Oct-2025 07:49:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/winshopbd/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/winshopbd/public_html/config/queue.php on line 16
+[15-Oct-2025 07:49:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/winshopbd/public_html/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/winshopbd/public_html/config/cache.php on line 18
+[15-Oct-2025 07:49:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/winshopbd/public_html/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/winshopbd/public_html/config/filesystems.php on line 16
+[15-Oct-2025 07:49:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/winshopbd/public_html/config/app.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/winshopbd/public_html/config/app.php on line 18
+[15-Oct-2025 07:49:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/winshopbd/public_html/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/winshopbd/public_html/config/view.php on line 17
+[15-Oct-2025 07:49:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/winshopbd/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/winshopbd/public_html/config/broadcasting.php on line 18
+[15-Oct-2025 07:49:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/winshopbd/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/winshopbd/public_html/config/services.php on line 18
+[15-Oct-2025 07:49:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/winshopbd/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/winshopbd/public_html/config/mail.php on line 16

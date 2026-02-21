@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>হোমপেজ সেকশন ম্যানেজমেন্ট</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .section-card { transition: all 0.3s ease; }
+        .section-card:hover { transform: translateY(-2px); }
+        .toggle-switch { position: relative; width: 50px; height: 24px; }
+        .toggle-switch input { opacity: 0; width: 0; height: 0; }
+        .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 24px; }
+        .slider:before { position: absolute; content: ""; height: 18px; width: 18px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; }
+        input:checked + .slider { background-color: #10b981; }
+        input:checked + .slider:before { transform: translateX(26px); }
+        .priority-high { border-left: 4px solid #ef4444; }
+        .priority-medium { border-left: 4px solid #f59e0b; }
+        .priority-low { border-left: 4px solid #10b981; }
+        .drag-handle { cursor: move; }
+        .dragging { opacity: 0.5; }
+        .drop-zone { border: 2px dashed #cbd5e1; background-color: #f8fafc; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="header"></div>
+    
+    <div class="container mx-auto px-6 py-8">
+        <!-- Hero Section -->
+        <section class="gradient-bg text-white rounded-lg p-8 mb-8">
+            <h1 class="text-4xl font-bold mb-4">হোমপেজ সেকশন ম্যানেজমেন্ট</h1>
+            <p class="text-xl mb-6">অ্যাডমিন প্যানেল থেকে সেকশন কন্ট্রোল সিস্টেম</p>
+        </section>
+
+        <!-- Control Panel -->
+        <section class="mb-8">
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <div class="flex flex-wrap items-center justify-between mb-6">
+                    <h2 class="text-2xl font-bold text-gray-800">সেকশন কন্ট্রোল প্যানেল</h2>
+                    <div class="flex space-x-3">
+                        <button onclick="saveConfiguration()" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition">
+                            <i class="fas fa-save mr-2"></i>সেভ কনফিগারেশন
+                        </button>
+                        <button onclick="resetToDefault()" class="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600 transition">
+                            <i class="fas fa-undo mr-2"></i>ডিফল্টে রিসেট
+                        </button>
+                        <button onclick="previewHomepage()" class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition">
+                            <i class="fas fa-eye mr-2"></i>প্রিভিউ
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="grid md:grid-cols-4 gap-4 mb-6">
+                    <div class="bg-green-50 p-4 rounded-lg text-center">
+                        <i class="fas fa-eye text-green-500 text-2xl mb-2"></i>
+                        <h3 class="font-semibold">সক্রিয় সেকশন</h3>
+                        <p class="text-2xl font-bold text-green-600" id="activeCount">12</p>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded-lg text-center">
+                        <i class="fas fa-eye-slash text-red-500 text-2xl mb-2"></i>
+                        <h3 class="font-semibold">নিষ্ক্রিয় সেকশন</h3>
+                        <p class="text-2xl font-bold text-red-600" id="inactiveCount">3</p>
+                    </div>
+                    <div class="bg-blue-50 p-4 rounded-lg text-center">
+                        <i class="fas fa-sort text-blue-500 text-2xl mb-2"></i>
+                        <h3 class="font-semibold">অর্ডার পরিবর্তন</h3>
+                        <p class="text-sm text-gray-600">ড্র্যাগ এন্ড ড্রপ</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                        <i class="fas fa-cog text-purple-500 text-2xl mb-2"></i>
+                        <h3 class="font-semibold">কাস্টমাইজ</h3>
+                        <p class="text-sm text-gray-600">সেটিংস</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sections Management -->
+        <section class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-6">সেকশনসমূহ ব্যবস্থাপনা</h3>
+                
+                <div id="sectionsContainer" class="space-y-4">
+                    <!-- Section 1: Hero Banner -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-high" data-section="hero_banner" data-priority="high">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-red-100 p-2 rounded">
+                                    <i class="fas fa-image text-red-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Hero Banner</h4>
+                                    <p class="text-sm text-gray-600">হোমপেজের প্রধান ব্যানার</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-red-500 text-white px-2 py-1 rounded text-xs">সর্বোচ্চ প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('hero_banner', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('hero_banner')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 2: Service Features -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-high" data-section="service_features" data-priority="high">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-blue-100 p-2 rounded">
+                                    <i class="fas fa-cogs text-blue-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Service Features</h4>
+                                    <p class="text-sm text-gray-600">সার্ভিস ফিচার প্রদর্শন</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-red-500 text-white px-2 py-1 rounded text-xs">সর্বোচ্চ প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('service_features', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('service_features')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 3: Featured Categories -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-high" data-section="featured_categories" data-priority="high">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-green-100 p-2 rounded">
+                                    <i class="fas fa-th-large text-green-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Featured Categories</h4>
+                                    <p class="text-sm text-gray-600">ফিচার্ড ক্যাটাগরি প্রদর্শন</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-red-500 text-white px-2 py-1 rounded text-xs">সর্বোচ্চ প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('featured_categories', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('featured_categories')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 4: Flash Sale -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-medium" data-section="flash_sale" data-priority="medium">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-yellow-100 p-2 rounded">
+                                    <i class="fas fa-bolt text-yellow-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Flash Sale</h4>
+                                    <p class="text-sm text-gray-600">ফ্ল্যাশ সেল অফার</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-yellow-500 text-white px-2 py-1 rounded text-xs">মধ্যম প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('flash_sale', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('flash_sale')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 5: Featured Products -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-high" data-section="featured_products" data-priority="high">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-purple-100 p-2 rounded">
+                                    <i class="fas fa-star text-purple-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Featured Products</h4>
+                                    <p class="text-sm text-gray-600">ফিচার্ড পণ্য প্রদর্শন</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-red-500 text-white px-2 py-1 rounded text-xs">সর্বোচ্চ প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('featured_products', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('featured_products')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 6: Best Selling Products -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-medium" data-section="best_selling_products" data-priority="medium">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-pink-100 p-2 rounded">
+                                    <i class="fas fa-fire text-pink-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Best Selling Products</h4>
+                                    <p class="text-sm text-gray-600">সেরা বিক্রিত পণ্য</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-yellow-500 text-white px-2 py-1 rounded text-xs">মধ্যম প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('best_selling_products', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('best_selling_products')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 7: Brand Showcase -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-low" data-section="brand_showcase" data-priority="low">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-indigo-100 p-2 rounded">
+                                    <i class="fas fa-award text-indigo-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Brand Showcase</h4>
+                                    <p class="text-sm text-gray-600">ব্র্যান্ড প্রদর্শন</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs">নিম্ন প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('brand_showcase', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('brand_showcase')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 8: Promo Banner -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-low" data-section="promo_banner" data-priority="low">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-gray-100 p-2 rounded">
+                                    <i class="fas fa-ad text-gray-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Promo Banner</h4>
+                                    <p class="text-sm text-gray-600">প্রমোশনাল ব্যানার</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs">নিম্ন প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" onchange="toggleSection('promo_banner', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('promo_banner')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 9: Top Selling Products -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-medium" data-section="top_selling_products" data-priority="medium">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-orange-100 p-2 rounded">
+                                    <i class="fas fa-trophy text-orange-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Top Selling Products</h4>
+                                    <p class="text-sm text-gray-600">সর্বাধিক বিক্রিত পণ্য</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-yellow-500 text-white px-2 py-1 rounded text-xs">মধ্যম প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('top_selling_products', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('top_selling_products')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 10: Collection -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-low" data-section="collection" data-priority="low">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-teal-100 p-2 rounded">
+                                    <i class="fas fa-layer-group text-teal-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Collection</h4>
+                                    <p class="text-sm text-gray-600">থিমড কালেকশন</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs">নিম্ন প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" onchange="toggleSection('collection', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('collection')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 11: Counter -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-low" data-section="counter" data-priority="low">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-cyan-100 p-2 rounded">
+                                    <i class="fas fa-chart-bar text-cyan-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Counter</h4>
+                                    <p class="text-sm text-gray-600">স্ট্যাটিস্টিক্স কাউন্টার</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs">নিম্ন প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" onchange="toggleSection('counter', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('counter')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 12: About Us -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-low" data-section="about_us" data-priority="low">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-lime-100 p-2 rounded">
+                                    <i class="fas fa-info-circle text-lime-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">About Us</h4>
+                                    <p class="text-sm text-gray-600">কোম্পানি পরিচিতি</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs">নিম্ন প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" checked onchange="toggleSection('about_us', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('about_us')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 13: Quote -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-low" data-section="quote" data-priority="low">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-amber-100 p-2 rounded">
+                                    <i class="fas fa-quote-left text-amber-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Quote</h4>
+                                    <p class="text-sm text-gray-600">কাস্টমার টেস্টিমনিয়াল</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs">নিম্ন প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" onchange="toggleSection('quote', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('quote')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 14: Recent Viewed -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-low" data-section="recent_viewed" data-priority="low">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-rose-100 p-2 rounded">
+                                    <i class="fas fa-history text-rose-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Recent Viewed</h4>
+                                    <p class="text-sm text-gray-600">সম্প্রতি দেখা পণ্য</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs">নিম্ন প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" onchange="toggleSection('recent_viewed', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('recent_viewed')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 15: Offer -->
+                    <div class="section-card bg-white border rounded-lg p-4 priority-low" data-section="offer" data-priority="low">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-4">
+                                <div class="drag-handle text-gray-400">
+                                    <i class="fas fa-grip-vertical"></i>
+                                </div>
+                                <div class="bg-violet-100 p-2 rounded">
+                                    <i class="fas fa-gift text-violet-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Offer</h4>
+                                    <p class="text-sm text-gray-600">স্পেশাল অফার</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <span class="bg-green-500 text-white px-2 py-1 rounded text-xs">নিম্ন প্রাধান্য</span>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" onchange="toggleSection('offer', this.checked)">
+                                    <span class="slider"></span>
+                                </label>
+                                <button onclick="editSection('offer')" class="text-blue-500 hover:text-blue-700">
+                                    <i class="fas fa-edit"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Configuration Preview -->
+        <section class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">বর্তমান কনফিগারেশন</h3>
+                <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto">
+                    <pre class="text-green-400 font-mono text-sm" id="configOutput">{
+  "active_sections": [
+    "hero_banner",
+    "service_features", 
+    "featured_categories",
+    "flash_sale",
+    "featured_products",
+    "best_selling_products",
+    "brand_showcase",
+    "top_selling_products",
+    "about_us"
+  ],
+  "section_order": [
+    "hero_banner",
+    "service_features",
+    "featured_categories",
+    "flash_sale",
+    "featured_products",
+    "best_selling_products",
+    "brand_showcase",
+    "top_selling_products",
+    "about_us"
+  ],
+  "last_updated": "2024-02-21T03:51:00Z"
+}</pre>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <div id="footer"></div>
+    
+    <script src="js/components.js"></script>
+    <script>
+        // Load components
+        loadComponent('header', 'components/header.html');
+        loadComponent('footer', 'components/footer.html');
+
+        // Section management
+        let sectionsConfig = {
+            active: ['hero_banner', 'service_features', 'featured_categories', 'flash_sale', 'featured_products', 'best_selling_products', 'brand_showcase', 'top_selling_products', 'about_us'],
+            order: ['hero_banner', 'service_features', 'featured_categories', 'flash_sale', 'featured_products', 'best_selling_products', 'brand_showcase', 'top_selling_products', 'about_us']
+        };
+
+        function toggleSection(sectionId, isActive) {
+            if (isActive) {
+                if (!sectionsConfig.active.includes(sectionId)) {
+                    sectionsConfig.active.push(sectionId);
+                }
+            } else {
+                sectionsConfig.active = sectionsConfig.active.filter(id => id !== sectionId);
+            }
+            updateCounters();
+            updateConfigOutput();
+        }
+
+        function updateCounters() {
+            const activeCount = sectionsConfig.active.length;
+            const totalCount = document.querySelectorAll('.section-card').length;
+            const inactiveCount = totalCount - activeCount;
+            
+            document.getElementById('activeCount').textContent = activeCount;
+            document.getElementById('inactiveCount').textContent = inactiveCount;
+        }
+
+        function updateConfigOutput() {
+            const config = {
+                active_sections: sectionsConfig.active,
+                section_order: sectionsConfig.order,
+                last_updated: new Date().toISOString()
+            };
+            document.getElementById('configOutput').textContent = JSON.stringify(config, null, 2);
+        }
+
+        function saveConfiguration() {
+            // Simulate saving to backend
+            alert('কনফিগারেশন সফলভাবে সেভ হয়েছে!');
+            console.log('Saving config:', sectionsConfig);
+        }
+
+        function resetToDefault() {
+            if (confirm('আপনি কি ডিফল্ট সেটিংসে ফিরে যেতে চান?')) {
+                location.reload();
+            }
+        }
+
+        function previewHomepage() {
+            alert('হোমপেজ প্রিভিউ নতুন ট্যাবে খোলা হবে');
+            window.open('/homepage-preview', '_blank');
+        }
+
+        function editSection(sectionId) {
+            alert(`সেকশন এডিট: ${sectionId}\nএখানে সেকশন স্পেসিফিক সেটিংস থাকবে`);
+        }
+
+        // Initialize drag and drop
+        function initializeDragAndDrop() {
+            const container = document.getElementById('sectionsContainer');
+            let draggedElement = null;
+
+            container.addEventListener('dragstart', (e) => {
+                if (e.target.classList.contains('section-card')) {
+                    draggedElement = e.target;
+                    e.target.classList.add('dragging');
+                }
+            });
+
+            container.addEventListener('dragend', (e) => {
+                if (e.target.classList.contains('section-card')) {
+                    e.target.classList.remove('dragging');
+                }
+            });
+
+            container.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                const afterElement = getDragAfterElement(container, e.clientY);
+                if (afterElement == null) {
+                    container.appendChild(draggedElement);
+                } else {
+                    container.insertBefore(draggedElement, afterElement);
+                }
+            });
+
+            function getDragAfterElement(container, y) {
+                const draggableElements = [...container.querySelectorAll('.section-card:not(.dragging)')];
+                
+                return draggableElements.reduce((closest, child) => {
+                    const box = child.getBoundingClientRect();
+                    const offset = y - box.top - box.height / 2;
+                    
+                    if (offset < 0 && offset > closest.offset) {
+                        return { offset: offset, element: child };
+                    } else {
+                        return closest;
+                    }
+                }, { offset: Number.NEGATIVE_INFINITY }).element;
+            }
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCounters();
+            updateConfigOutput();
+            initializeDragAndDrop();
+        });
+    </script>
+</body>
+</html>

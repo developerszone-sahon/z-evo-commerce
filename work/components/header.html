@@ -1,0 +1,71 @@
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+            <div class="flex items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg p-2">
+                        <i class="fas fa-shopping-bag text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-800">ইকমার্স সিস্টেম</h1>
+                        <p class="text-xs text-gray-500">ডকুমেন্টেশন</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="index.html" class="text-gray-700 hover:text-blue-500 transition font-medium">
+                    <i class="fas fa-home mr-1"></i>হোম
+                </a>
+                <a href="#features" class="text-gray-700 hover:text-blue-500 transition font-medium">
+                    <i class="fas fa-star mr-1"></i>বৈশিষ্ট্য
+                </a>
+                <a href="installation.html" class="text-gray-700 hover:text-blue-500 transition font-medium">
+                    <i class="fas fa-download mr-1"></i>ইনস্টলেশন
+                </a>
+                <a href="api.html" class="text-gray-700 hover:text-blue-500 transition font-medium">
+                    <i class="fas fa-code mr-1"></i>API
+                </a>
+                <button class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition">
+                    <i class="fab fa-github mr-2"></i>GitHub
+                </button>
+            </div>
+            
+            <!-- Mobile menu button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-700 hover:text-blue-500 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+            <div class="flex flex-col space-y-3">
+                <a href="index.html" class="text-gray-700 hover:text-blue-500 transition font-medium">
+                    <i class="fas fa-home mr-2"></i>হোম
+                </a>
+                <a href="#features" class="text-gray-700 hover:text-blue-500 transition font-medium">
+                    <i class="fas fa-star mr-2"></i>বৈশিষ্ট্য
+                </a>
+                <a href="installation.html" class="text-gray-700 hover:text-blue-500 transition font-medium">
+                    <i class="fas fa-download mr-2"></i>ইনস্টলেশন
+                </a>
+                <a href="api.html" class="text-gray-700 hover:text-blue-500 transition font-medium">
+                    <i class="fas fa-code mr-2"></i>API
+                </a>
+                <button class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition">
+                    <i class="fab fa-github mr-2"></i>GitHub
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<script>
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const menu = document.getElementById('mobile-menu');
+        menu.classList.toggle('hidden');
+    });
+</script>

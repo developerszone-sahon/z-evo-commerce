@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>অ্যাডমিন প্যানেল ডকুমেন্টেশন</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="header"></div>
+    
+    <div class="container mx-auto px-6 py-8">
+        <!-- Hero Section -->
+        <section class="gradient-bg text-white rounded-lg p-8 mb-8">
+            <h1 class="text-4xl font-bold mb-4">অ্যাডমিন প্যানেল ডকুমেন্টেশন</h1>
+            <p class="text-xl mb-6">সম্পূর্ণ ফিচার সমৃদ্ধ অ্যাডমিন ড্যাশবোর্ড</p>
+        </section>
+
+        <!-- Table of Contents -->
+        <div id="table-of-contents"></div>
+
+        <!-- Dashboard Overview -->
+        <section id="dashboard" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">ড্যাশবোর্ড ওভারভিউ</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <div class="grid md:grid-cols-4 gap-6 mb-8">
+                    <div class="bg-blue-50 rounded-lg p-4 text-center">
+                        <i class="fas fa-shopping-cart text-blue-500 text-3xl mb-2"></i>
+                        <h3 class="text-2xl font-bold text-blue-700">১,২৩৪</h3>
+                        <p class="text-gray-600">মোট অর্ডার</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-4 text-center">
+                        <i class="fas fa-box text-green-500 text-3xl mb-2"></i>
+                        <h3 class="text-2xl font-bold text-green-700">৫৬৭</h3>
+                        <p class="text-gray-600">পণ্য</p>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4 text-center">
+                        <i class="fas fa-users text-purple-500 text-3xl mb-2"></i>
+                        <h3 class="text-2xl font-bold text-purple-700">৮৯০</h3>
+                        <p class="text-gray-600">কাস্টমার</p>
+                    </div>
+                    <div class="bg-yellow-50 rounded-lg p-4 text-center">
+                        <i class="fas fa-dollar-sign text-yellow-600 text-3xl mb-2"></i>
+                        <h3 class="text-2xl font-bold text-yellow-700">৳২.৫M</h3>
+                        <p class="text-gray-600">মোট বিক্রয়</p>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-semibold mb-4">ড্যাশবোর্ড বৈশিষ্ট্য</h3>
+                <ul class="space-y-3">
+                    <li class="flex items-start">
+                        <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-700">রিয়েল-টাইম স্ট্যাটিস্টিক্স</h4>
+                            <p class="text-gray-600 text-sm">লাইভ অর্ডার, বিক্রয় এবং কাস্টমার ডেটা</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-700">সেলস চার্ট</h4>
+                            <p class="text-gray-600 text-sm">মাসিক/সাপ্তাহিক বিক্রয় রিপোর্ট এবং গ্রাফ</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-700">সাম্প্রতিক অ্যাক্টিভিটি</h4>
+                            <p class="text-gray-600 text-sm">সর্বশেষ অর্ডার এবং কাস্টমার রেজিস্ট্রেশন</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- User Management -->
+        <section id="user-management" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">ব্যবহারকারী ব্যবস্থাপনা</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">অ্যাডমিন ব্যবহারকারী</h3>
+                <div class="space-y-4">
+                    <div class="border-l-4 border-blue-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">রোল এবং পারমিশন</h4>
+                        <p class="text-gray-600">Spatie Laravel Permission প্যাকেজ ব্যবহার করে রোল ভিত্তিক অ্যাক্সেস কন্ট্রোল</p>
+                    </div>
+                    <div class="border-l-4 border-green-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">ব্যবহারকারী CRUD</h4>
+                        <p class="text-gray-600">অ্যাডমিন ব্যবহারকারী তৈরি, এডিট, ডিলিট এবং স্ট্যাটাস ম্যানেজমেন্ট</p>
+                    </div>
+                    <div class="border-l-4 border-purple-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">পাসওয়ার্ড সিকিউরিটি</h4>
+                        <p class="text-gray-600">পাসওয়ার্ড পরিবর্তন এবং লক সিস্টেম</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Management -->
+        <section id="product-management" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">পণ্য ব্যবস্থাপনা</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">পণ্য বৈশিষ্ট্য</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold mb-3">বেসিক ফিচার</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>পণ্য CRUD অপারেশন</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>ক্যাটাগরি এবং সাবক্যাটাগরি</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>ব্র্যান্ড ম্যানেজমেন্ট</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>পণ্য ইমেজ গ্যালারি</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-3">অ্যাডভান্সড ফিচার</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>কালার এবং সাইজ ভ্যারিয়েন্ট</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>স্টক ম্যানেজমেন্ট</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>প্রাইস ম্যানেজমেন্ট</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>হট ডিল এবং ফিচার্ড পণ্য</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Management -->
+        <section id="order-management" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">অর্ডার ব্যবস্থাপনা</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">অর্ডার প্রসেসিং</h3>
+                <div class="space-y-4">
+                    <div class="bg-gray-50 rounded-lg p-4">
+                        <h4 class="font-semibold mb-2">অর্ডার স্ট্যাটাস</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">পেন্ডিং</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">প্রসেসিং</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">শিপিং</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">ডেলিভারড</span>
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm">ক্যান্সেলড</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <h4 class="font-semibold">ফিচারসমূহ</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>অর্ডার লিস্টিং এবং ফিল্টারিং</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>অর্ডার ডিটেইলস ভিউ</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>স্ট্যাটাস আপডেট</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>ইনভয়েস জেনারেশন</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>কুরিয়ার ইন্টিগ্রেশন (Pathao)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Settings -->
+        <section id="settings" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">সেটিংস</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">জেনারেল সেটিংস</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-semibold mb-3">সাইট কনফিগারেশন</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><i class="fas fa-cog text-gray-500 mr-2"></i>সাইট নাম এবং লোগো</li>
+                            <li><i class="fas fa-cog text-gray-500 mr-2"></i>যোগাযোগ তথ্য</li>
+                            <li><i class="fas fa-cog text-gray-500 mr-2"></i>কারেন্সি সেটিংস</li>
+                            <li><i class="fas fa-cog text-gray-500 mr-2"></i>শিপিং কনফিগারেশন</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-3">মার্কেটিং সেটিংস</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li><i class="fab fa-facebook text-blue-500 mr-2"></i>Facebook ট্র্যাকিং</li>
+                            <li><i class="fab fa-google text-red-500 mr-2"></i>Google Tag Manager</li>
+                            <li><i class="fas fa-pixel text-purple-500 mr-2"></i>Facebook Pixel</li>
+                            <li><i class="fas fa-share-alt text-green-500 mr-2"></i>সোশ্যাল মিডিয়া</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <div id="footer"></div>
+    
+    <script src="js/components.js"></script>
+    <script>
+        loadComponent('header', 'components/header.html');
+        loadComponent('footer', 'components/footer.html');
+    </script>
+</body>
+</html>

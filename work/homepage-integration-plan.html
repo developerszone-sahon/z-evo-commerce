@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>হোমপেজ ইন্টিগ্রেশন পরিকল্পনা</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .integration-box { border: 2px dashed #3b82f6; background-color: #f0f9ff; }
+        .existing-box { border: 2px dashed #10b981; background-color: #f0fdf4; }
+        .new-box { border: 2px dashed #f59e0b; background-color: #fffbeb; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="header"></div>
+    
+    <div class="container mx-auto px-6 py-8">
+        <!-- Hero Section -->
+        <section class="gradient-bg text-white rounded-lg p-8 mb-8">
+            <h1 class="text-4xl font-bold mb-4">হোমপেজ ইন্টিগ্রেশন পরিকল্পনা</h1>
+            <p class="text-xl mb-6">ViserMart হোমপেজে ডকুমেন্টেশন স্ট্রাকচার ইন্টিগ্রেট করার পরিকল্পনা</p>
+        </section>
+
+        <!-- Current Analysis -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">বর্তমান হোমপেজ বিশ্লেষণ</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4 text-green-600">বর্তমান স্ট্রাকচার</h3>
+                    <div class="existing-box rounded-lg p-4">
+                        <h4 class="font-semibold mb-3">home.html (731KB)</h4>
+                        <ul class="text-sm space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>Bootstrap 5 ফ্রেমওয়ার্ক</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>jQuery 3.7.1</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>Owl Carousel</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>Select2</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>Lazy Loading</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check text-green-500 mr-2"></i>
+                                <span>Google reCAPTCHA</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4 text-blue-600">ডকুমেন্টেশন স্ট্রাকচার</h3>
+                    <div class="new-box rounded-lg p-4">
+                        <h4 class="font-semibold mb-3">Modular Components</h4>
+                        <ul class="text-sm space-y-2">
+                            <li class="flex items-center">
+                                <i class="fas fa-plus text-blue-500 mr-2"></i>
+                                <span>Tailwind CSS 2.2.19</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-plus text-blue-500 mr-2"></i>
+                                <span>FontAwesome 6.0.0</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-plus text-blue-500 mr-2"></i>
+                                <span>Modular Components</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-plus text-blue-500 mr-2"></i>
+                                <span>Dynamic Loading</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-plus text-blue-500 mr-2"></i>
+                                <span>Admin Control Panel</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Integration Strategy -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">ইন্টিগ্রেশন স্ট্র্যাটেজি</h2>
+            
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h3 class="text-xl font-semibold mb-4">পর্যায়ক্রমিক ইন্টিগ্রেশন পরিকল্পনা</h3>
+                
+                <div class="space-y-6">
+                    <!-- Phase 1 -->
+                    <div class="border-l-4 border-blue-500 pl-4">
+                        <h4 class="font-semibold text-lg mb-2">পর্যায় ১: কম্পোনেন্ট মাইগ্রেশন</h4>
+                        <div class="bg-blue-50 rounded-lg p-4">
+                            <ul class="text-sm space-y-2">
+                                <li>• বর্তমান CSS ক্লাসেস রেখে টেলউইন্ড যোগ করা</li>
+                                <li>• হেডার/ফুটার কম্পোনেন্ট তৈরি</li>
+                                <li>• জাভাস্ক্রিপ্ট ফাংশন অপ্টিমাইজেশন</li>
+                                <li>• বিদ্যমান লজিক সংরক্ষণ</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Phase 2 -->
+                    <div class="border-l-4 border-green-500 pl-4">
+                        <h4 class="font-semibold text-lg mb-2">পর্যায় ২: সেকশন ম্যানেজমেন্ট</h4>
+                        <div class="bg-green-50 rounded-lg p-4">
+                            <ul class="text-sm space-y-2">
+                                <li>• অ্যাডমিন কন্ট্রোল প্যানেল ইন্টিগ্রেশন</li>
+                                <li>• ডাইনামিক সেকশন লোডিং</li>
+                                <li>• ডাটাবেস কনফিগারেশন</li>
+                                <li>• API এন্ডপয়েন্ট তৈরি</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Phase 3 -->
+                    <div class="border-l-4 border-purple-500 pl-4">
+                        <h4 class="font-semibold text-lg mb-2">পর্যায় ৩: পূর্ণ ইন্টিগ্রেশন</h4>
+                        <div class="bg-purple-50 rounded-lg p-4">
+                            <ul class="text-sm space-y-2">
+                                <li>• সম্পূর্ণ মডিউলার স্ট্রাকচার</li>
+                                <li>• রিয়েল-টাইম আপডেট</li>
+                                <li>• পারফরম্যান্স অপ্টিমাইজেশন</li>
+                                <li>• টেস্টিং এবং ডিবাগিং</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Implementation -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">টেকনিক্যাল ইমপ্লিমেন্টেশন</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- CSS Integration -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4 text-blue-600">CSS ইন্টিগ্রেশন</h3>
+                    <div class="integration-box rounded-lg p-4 mb-4">
+                        <h4 class="font-semibold mb-3">হাইব্রিড অ্যাপ্রোচ</h4>
+                        <div class="bg-gray-900 rounded-lg p-3 overflow-x-auto">
+                            <pre class="text-green-400 text-xs"><code><!-- বিদ্যমান CSS রাখুন -->
+<link rel="stylesheet" href="assets/global/css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/templates/basic/css/main.css">
+
+<!-- টেলউইন্ড যোগ করুন -->
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+<!-- কাস্টম স্টাইল -->
+<style>
+    .existing-classes { /* বিদ্যমান স্টাইল */ }
+    .new-tailwind-classes { /* নতুন স্টাইল */ }
+</style></code></pre>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span class="text-sm">Bootstrap ক্লাসেস সংরক্ষণ</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span class="text-sm">Tailwind ইউটিলিটি ক্লাসেস</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span class="text-sm">কাস্টম CSS মার্জ</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- JavaScript Integration -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4 text-green-600">জাভাস্ক্রিপ্ট ইন্টিগ্রেশন</h3>
+                    <div class="integration-box rounded-lg p-4 mb-4">
+                        <h4 class="font-semibold mb-3">মডিউলার লোডিং</h4>
+                        <div class="bg-gray-900 rounded-lg p-3 overflow-x-auto">
+                            <pre class="text-green-400 text-xs"><code><!-- বিদ্যমান jQuery রাখুন -->
+<script src="assets/global/js/jquery-3.7.1.min.js"></script>
+<script src="assets/global/js/bootstrap.bundle.min.js"></script>
+
+<!-- নতুন কম্পোনেন্ট লোডার -->
+<script src="js/components.js"></script>
+
+<!-- ইন্টিগ্রেশন স্ক্রিপ্ট -->
+<script>
+    // বিদ্যমান ফাংশন সংরক্ষণ
+    $(document).ready(function() {
+        // বিদ্যমান কোড
+        
+        // নতুন কম্পোনেন্ট লোড
+        loadComponent('header', 'components/header.html');
+        loadComponent('footer', 'components/footer.html');
+    });
+</script></code></pre>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span class="text-sm">jQuery ফাংশন সংরক্ষণ</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span class="text-sm">মডিউলার কম্পোনেন্ট</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span class="text-sm">অ্যাডমিন কন্ট্রোল</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Component Mapping -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">কম্পোনেন্ট ম্যাপিং</h2>
+            
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">বিদ্যমান vs নতুন কম্পোনেন্ট</h3>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full table-auto">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="px-4 py-2 text-left">বিদ্যমান সেকশন</th>
+                                <th class="px-4 py-2 text-left">নতুন কম্পোনেন্ট</th>
+                                <th class="px-4 py-2 text-left">ইন্টিগ্রেশন পদ্ধতি</th>
+                                <th class="px-4 py-2 text-left">অ্যাডমিন কন্ট্রোল</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="px-4 py-3">Header Area</td>
+                                <td class="px-4 py-3">components/header.html</td>
+                                <td class="px-4 py-3">Progressive Migration</td>
+                                <td class="px-4 py-3">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Yes</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="px-4 py-3">Hero Banner</td>
+                                <td class="px-4 py-3">Dynamic Section</td>
+                                <td class="px-4 py-3">Admin Controlled</td>
+                                <td class="px-4 py-3">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Yes</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="px-4 py-3">Categories Section</td>
+                                <td class="px-4 py-3">featured_categories</td>
+                                <td class="px-4 py-3">Template Replace</td>
+                                <td class="px-4 py-3">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Yes</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="px-4 py-3">Flash Sale</td>
+                                <td class="px-4 py-3">flash_sale</td>
+                                <td class="px-4 py-3">Enhanced Version</td>
+                                <td class="px-4 py-3">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Yes</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="px-4 py-3">Top Brands</td>
+                                <td class="px-4 py-3">brand_showcase</td>
+                                <td class="px-4 py-3">Template Replace</td>
+                                <td class="px-4 py-3">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Yes</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="px-4 py-3">Service Section</td>
+                                <td class="px-4 py-3">service_features</td>
+                                <td class="px-4 py-3">Enhanced Version</td>
+                                <td class="px-4 py-3">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Yes</span>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="px-4 py-3">Footer Area</td>
+                                <td class="px-4 py-3">components/footer.html</td>
+                                <td class="px-4 py-3">Progressive Migration</td>
+                                <td class="px-4 py-3">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Yes</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Implementation Steps -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">ইমপ্লিমেন্টেশন স্টেপস</h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-blue-600 font-bold">1</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3">ব্যাকআপ এবং প্রিপারেশন</h3>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• home.html ব্যাকআপ</li>
+                        <li>• assets ফোল্ডার ব্যাকআপ</li>
+                        <li>• ডাটাবেস ব্যাকআপ</li>
+                        <li>• টেস্টিং এনভায়রনমেন্ট</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-green-600 font-bold">2</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3">কম্পোনেন্ট ক্রিয়েশন</h3>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• components/ ফোল্ডার তৈরি</li>
+                        <li>• header.html তৈরি</li>
+                        <li>• footer.html তৈরি</li>
+                        <li>• components.js তৈরি</li>
+                    </ul>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                    <div class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                        <span class="text-purple-600 font-bold">3</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3">ইন্টিগ্রেশন</h3>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• CSS মার্জিং</li>
+                        <li>• জাভাস্ক্রিপ্ট ইন্টিগ্রেশন</li>
+                        <li>• সেকশন রিপ্লেসমেন্ট</li>
+                        <li>• টেস্টিং</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Risk Assessment -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">রিস্ক অ্যাসেসমেন্ট</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4 text-red-600">সম্ভাব্য ঝুঁকি</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-exclamation-triangle text-red-500 mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">CSS কনফ্লিক্ট</h4>
+                                <p class="text-sm text-gray-600">Bootstrap এবং Tailwind ক্লাস কনফ্লিক্ট</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-exclamation-triangle text-red-500 mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">jQuery কনফ্লিক্ট</h4>
+                                <p class="text-sm text-gray-600">মাল্টিপল jQuery ভার্শন</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-exclamation-triangle text-red-500 mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">পারফরম্যান্স</h4>
+                                <p class="text-sm text-gray-600">অতিরিক্ত লোডিং টাইম</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4 text-green-600">মিটিগেশন স্ট্র্যাটেজি</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-shield-alt text-green-500 mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">গ্রেজুয়াল মাইগ্রেশন</h4>
+                                <p class="text-sm text-gray-600">ধীরে ধীরে কম্পোনেন্ট পরিবর্তন</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-shield-alt text-green-500 mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">কম্প্যাটিবিলিটি টেস্ট</h4>
+                                <p class="text-sm text-gray-600">ব্রাউজার কম্প্যাটিবিলিটি চেক</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-shield-alt text-green-500 mr-3 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold">রোলব্যাক প্ল্যান</h4>
+                                <p class="text-sm text-gray-600">ব্যাকআপ থেকে রিস্টোর</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">ইন্টিগ্রেশন বেনিফিটস</h2>
+            
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-cogs text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold mb-2">অ্যাডমিন কন্ট্রোল</h3>
+                        <p class="text-sm text-gray-600">সম্পূর্ণ হোমপেজ অ্যাডমিন প্যানেল থেকে নিয়ন্ত্রণ করা যাবে</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-rocket text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold mb-2">ফাস্ট ডেভেলপমেন্ট</h3>
+                        <p class="text-sm text-gray-600">মডিউলার স্ট্রাকচারে দ্রুত ডেভেলপমেন্ট</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-sync text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold mb-2">ইজি মেইনটেনেন্স</h3>
+                        <p class="text-sm text-gray-600">কম্পোনেন্ট ভিত্তিক সহজ মেইনটেনেন্স</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <div id="footer"></div>
+    
+    <script src="js/components.js"></script>
+    <script>
+        loadComponent('header', 'components/header.html');
+        loadComponent('footer', 'components/footer.html');
+    </script>
+</body>
+</html>

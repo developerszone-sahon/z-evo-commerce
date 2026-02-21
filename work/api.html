@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API ডকুমেন্টেশন</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .method-get { background-color: #61affe; }
+        .method-post { background-color: #49cc90; }
+        .method-put { background-color: #fca130; }
+        .method-delete { background-color: #f93e3e; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="header"></div>
+    
+    <div class="container mx-auto px-6 py-8">
+        <!-- Hero Section -->
+        <section class="gradient-bg text-white rounded-lg p-8 mb-8">
+            <h1 class="text-4xl font-bold mb-4">API ডকুমেন্টেশন</h1>
+            <p class="text-xl mb-6">RESTful API এন্ডপয়েন্ট এবং ব্যবহারের নির্দেশিকা</p>
+        </section>
+
+        <!-- Table of Contents -->
+        <div id="table-of-contents"></div>
+
+        <!-- Authentication -->
+        <section id="authentication" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">অথেনটিকেশন</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">API অথেনটিকেশন</h3>
+                <div class="space-y-4">
+                    <div class="border-l-4 border-blue-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">Bearer Token</h4>
+                        <p class="text-gray-600">Laravel Sanctum ব্যবহার করে API অথেনটিকেশন</p>
+                        <div class="bg-gray-100 p-3 rounded mt-2">
+                            <code class="text-sm">Authorization: Bearer {token}</code>
+                        </div>
+                    </div>
+                    <div class="border-l-4 border-green-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">লগইন এন্ডপয়েন্ট</h4>
+                        <p class="text-gray-600">টোকেন পেতে লগইন করুন</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products API -->
+        <section id="products-api" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">পণ্য API</h2>
+            
+            <!-- Get Products -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <div class="flex items-center mb-4">
+                    <span class="method-get text-white px-3 py-1 rounded text-sm mr-3">GET</span>
+                    <h3 class="text-xl font-semibold">/api/products</h3>
+                </div>
+                <p class="text-gray-600 mb-4">সব পণ্যের তালিকা পান</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">প্যারামিটার</h4>
+                    <div class="table-responsive">
+                        <table class="min-w-full table-auto border">
+                            <thead class="bg-gray-100">
+                                <tr>
+                                    <th class="px-4 py-2 text-left">প্যারামিটার</th>
+                                    <th class="px-4 py-2 text-left">টাইপ</th>
+                                    <th class="px-4 py-2 text-left">বর্ণনা</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b">
+                                    <td class="px-4 py-2 font-mono text-sm">page</td>
+                                    <td class="px-4 py-2">integer</td>
+                                    <td class="px-4 py-2">পেজ নম্বর (ডিফল্ট: 1)</td>
+                                </tr>
+                                <tr class="border-b">
+                                    <td class="px-4 py-2 font-mono text-sm">limit</td>
+                                    <td class="px-4 py-2">integer</td>
+                                    <td class="px-4 py-2">আইটেম পরিমাণ (ডিফল্ট: 10)</td>
+                                </tr>
+                                <tr class="border-b">
+                                    <td class="px-4 py-2 font-mono text-sm">category</td>
+                                    <td class="px-4 py-2">string</td>
+                                    <td class="px-4 py-2">ক্যাটাগরি ফিল্টার</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">রেসপন্স উদাহরণ</h4>
+                    <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto">
+                        <pre class="text-green-400 font-mono text-sm"><code>{
+    "success": true,
+    "data": [
+        {
+            "id": 1,
+            "name": "পণ্যের নাম",
+            "slug": "product-name",
+            "price": 1200.00,
+            "category": {
+                "id": 1,
+                "name": "ক্যাটাগরি নাম"
+            },
+            "image": "http://example.com/image.jpg"
+        }
+    ],
+    "pagination": {
+        "current_page": 1,
+        "total_pages": 5,
+        "total_items": 50
+    }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Get Single Product -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <div class="flex items-center mb-4">
+                    <span class="method-get text-white px-3 py-1 rounded text-sm mr-3">GET</span>
+                    <h3 class="text-xl font-semibold">/api/products/{id}</h3>
+                </div>
+                <p class="text-gray-600 mb-4">নির্দিষ্ট পণ্যের তথ্য পান</p>
+            </div>
+
+            <!-- Create Product -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <div class="flex items-center mb-4">
+                    <span class="method-post text-white px-3 py-1 rounded text-sm mr-3">POST</span>
+                    <h3 class="text-xl font-semibold">/api/products</h3>
+                </div>
+                <p class="text-gray-600 mb-4">নতুন পণ্য তৈরি করুন</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">রিকোয়েস্ট বডি</h4>
+                    <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto">
+                        <pre class="text-green-400 font-mono text-sm"><code>{
+    "name": "পণ্যের নাম",
+    "slug": "product-slug",
+    "price": 1200.00,
+    "category_id": 1,
+    "description": "পণ্যের বর্ণনা",
+    "status": true
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Orders API -->
+        <section id="orders-api" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">অর্ডার API</h2>
+            
+            <!-- Create Order -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <div class="flex items-center mb-4">
+                    <span class="method-post text-white px-3 py-1 rounded text-sm mr-3">POST</span>
+                    <h3 class="text-xl font-semibold">/api/orders</h3>
+                </div>
+                <p class="text-gray-600 mb-4">নতুন অর্ডার তৈরি করুন</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">রিকোয়েস্ট বডি</h4>
+                    <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto">
+                        <pre class="text-green-400 font-mono text-sm"><code>{
+    "customer_id": 1,
+    "items": [
+        {
+            "product_id": 1,
+            "quantity": 2,
+            "price": 1200.00
+        }
+    ],
+    "shipping_address": {
+        "name": "কাস্টমার নাম",
+        "phone": "01712345678",
+        "address": "ঠিকানা",
+        "city": "শহর",
+        "postal_code": "1200"
+    }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Get Orders -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <div class="flex items-center mb-4">
+                    <span class="method-get text-white px-3 py-1 rounded text-sm mr-3">GET</span>
+                    <h3 class="text-xl font-semibold">/api/orders</h3>
+                </div>
+                <p class="text-gray-600 mb-4">অর্ডারের তালিকা পান</p>
+            </div>
+
+            <!-- Get Order Details -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <div class="flex items-center mb-4">
+                    <span class="method-get text-white px-3 py-1 rounded text-sm mr-3">GET</span>
+                    <h3 class="text-xl font-semibold">/api/orders/{id}</h3>
+                </div>
+                <p class="text-gray-600 mb-4">নির্দিষ্ট অর্ডারের বিস্তারিত পান</p>
+            </div>
+        </section>
+
+        <!-- Categories API -->
+        <section id="categories-api" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">ক্যাটাগরি API</h2>
+            
+            <!-- Get Categories -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <div class="flex items-center mb-4">
+                    <span class="method-get text-white px-3 py-1 rounded text-sm mr-3">GET</span>
+                    <h3 class="text-xl font-semibold">/api/categories</h3>
+                </div>
+                <p class="text-gray-600 mb-4">সব ক্যাটাগরির তালিকা পান</p>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold mb-2">রেসপন্স উদাহরণ</h4>
+                    <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto">
+                        <pre class="text-green-400 font-mono text-sm"><code>{
+    "success": true,
+    "data": [
+        {
+            "id": 1,
+            "name": "ইলেকট্রনিক্স",
+            "slug": "electronics",
+            "status": true,
+            "products_count": 25
+        }
+    ]
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Error Responses -->
+        <section id="error-responses" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">এরর রেসপন্স</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">স্ট্যান্ডার্ড এরর ফরম্যাট</h3>
+                <div class="space-y-4">
+                    <div class="border-l-4 border-red-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">400 Bad Request</h4>
+                        <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto mt-2">
+                            <pre class="text-red-400 font-mono text-sm"><code>{
+    "success": false,
+    "error": {
+        "code": "VALIDATION_ERROR",
+        "message": "Invalid input data",
+        "details": {
+            "name": ["The name field is required."],
+            "email": ["The email must be a valid email address."]
+        }
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                    
+                    <div class="border-l-4 border-yellow-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">401 Unauthorized</h4>
+                        <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto mt-2">
+                            <pre class="text-yellow-400 font-mono text-sm"><code>{
+    "success": false,
+    "error": {
+        "code": "UNAUTHORIZED",
+        "message": "Authentication required"
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                    
+                    <div class="border-l-4 border-orange-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">404 Not Found</h4>
+                        <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto mt-2">
+                            <pre class="text-orange-400 font-mono text-sm"><code>{
+    "success": false,
+    "error": {
+        "code": "NOT_FOUND",
+        "message": "Resource not found"
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                    
+                    <div class="border-l-4 border-purple-500 pl-4">
+                        <h4 class="font-semibold text-gray-700">500 Internal Server Error</h4>
+                        <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto mt-2">
+                            <pre class="text-purple-400 font-mono text-sm"><code>{
+    "success": false,
+    "error": {
+        "code": "INTERNAL_ERROR",
+        "message": "Internal server error"
+    }
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rate Limiting -->
+        <section id="rate-limiting" class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">রেট লিমিটিং</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">API রেট লিমিট</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center">
+                        <i class="fas fa-clock text-blue-500 mr-3"></i>
+                        <span class="text-gray-700">প্রতি মিনিটে ৬০ টি রিকোয়েস্ট</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-hourglass-half text-green-500 mr-3"></i>
+                        <span class="text-gray-700">প্রতি ঘন্টায় ১০০০ টি রিকোয়েস্ট</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar text-purple-500 mr-3"></i>
+                        <span class="text-gray-700">প্রতিদিন ১০,০০০ টি রিকোয়েস্ট</span>
+                    </div>
+                </div>
+                
+                <div class="mt-4 p-4 bg-yellow-50 rounded-lg">
+                    <h4 class="font-semibold text-yellow-800 mb-2">রেট লিমিট এরর</h4>
+                    <div class="bg-gray-900 rounded-lg p-4 overflow-x-auto">
+                        <pre class="text-yellow-400 font-mono text-sm"><code>{
+    "success": false,
+    "error": {
+        "code": "RATE_LIMIT_EXCEEDED",
+        "message": "Too many requests. Please try again later.",
+        "retry_after": 60
+    }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <div id="footer"></div>
+    
+    <script src="js/components.js"></script>
+    <script>
+        loadComponent('header', 'components/header.html');
+        loadComponent('footer', 'components/footer.html');
+    </script>
+</body>
+</html>

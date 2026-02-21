@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>হোমপেজ পরিকল্পনা - ইকমার্স সিস্টেম</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .section-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        .section-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .priority-high { border-left-color: #ef4444; }
+        .priority-medium { border-left-color: #f59e0b; }
+        .priority-low { border-left-color: #10b981; }
+        .section-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="header"></div>
+    
+    <div class="container mx-auto px-6 py-8">
+        <!-- Hero Section -->
+        <section class="gradient-bg text-white rounded-lg p-8 mb-8">
+            <h1 class="text-4xl font-bold mb-4">হোমপেজ পরিকল্পনা</h1>
+            <p class="text-xl mb-6">ইকমার্স সিস্টেমের জন্য অপ্টিমাইজড হোমপেজ লেআউট</p>
+        </section>
+
+        <!-- Layout Strategy -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">লেআউট কৌশল</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-blue-50 rounded-lg p-4">
+                        <i class="fas fa-eye text-blue-500 text-2xl mb-2"></i>
+                        <h3 class="font-semibold">ভিজ্যুয়াল হায়ারার্কি</h3>
+                        <p class="text-sm text-gray-600">সবচেয়ে গুরুত্বপূর্ণ সেকশন উপরে</p>
+                    </div>
+                    <div class="bg-green-50 rounded-lg p-4">
+                        <i class="fas fa-shopping-cart text-green-500 text-2xl mb-2"></i>
+                        <h3 class="font-semibold">কনভার্শন ফোকাস</h3>
+                        <p class="text-sm text-gray-600">কেনার সিদ্ধান্তে সাহায্য</p>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4">
+                        <i class="fas fa-tachometer-alt text-purple-500 text-2xl mb-2"></i>
+                        <h3 class="font-semibold">পারফরম্যান্স</h3>
+                        <p class="text-sm text-gray-600">দ্রুত লোডিং এবং রেসপন্সিভ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Homepage Sections Plan -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">সেকশন অনুযায়ী পরিকল্পনা</h2>
+            
+            <!-- Above the Fold -->
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold mb-4 text-gray-700">
+                    <i class="fas fa-arrow-up text-red-500 mr-2"></i>Above the Fold (প্রথম দৃশ্য)
+                </h3>
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-high">
+                        <div class="flex items-start">
+                            <div class="section-number bg-red-500 mr-4">1</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Hero Banner</h4>
+                                <p class="text-gray-600 mb-3">hero_banner.blade.php - মূল অ্যাট্রাকশন সেকশন</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">সর্বোচ্চ প্রাধান্য</span>
+                                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">ব্যানার</span>
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">CTA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-high">
+                        <div class="flex items-start">
+                            <div class="section-number bg-red-500 mr-4">2</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Service Features</h4>
+                                <p class="text-gray-600 mb-3">service_features.blade.php - মূল সেবাসমূহ</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">সর্বোচ্চ প্রাধান্য</span>
+                                    <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">ট্রাস্ট</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Content -->
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold mb-4 text-gray-700">
+                    <i class="fas fa-star text-yellow-500 mr-2"></i>কোর কন্টেন্ট
+                </h3>
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-high">
+                        <div class="flex items-start">
+                            <div class="section-number bg-orange-500 mr-4">3</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Featured Categories</h4>
+                                <p class="text-gray-600 mb-3">featured_categories.blade.php - প্রধান ক্যাটাগরি</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-orange-100 text-orange-800 px-2 py-1 rounded text-sm">উচ্চ প্রাধান্য</span>
+                                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">নেভিগেশন</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-medium">
+                        <div class="flex items-start">
+                            <div class="section-number bg-orange-500 mr-4">4</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Featured Products</h4>
+                                <p class="text-gray-600 mb-3">featured_products.blade.php - বৈশিষ্ট্যযুক্ত পণ্য</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">মাঝারি প্রাধান্য</span>
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">পণ্য</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-medium">
+                        <div class="flex items-start">
+                            <div class="section-number bg-orange-500 mr-4">5</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Flash Sale</h4>
+                                <p class="text-gray-600 mb-3">flash_sale.blade.php - ফ্ল্যাশ সেল</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">মাঝারি প্রাধান্য</span>
+                                    <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">আর্জেন্ট</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Building -->
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold mb-4 text-gray-700">
+                    <i class="fas fa-shield-alt text-green-500 mr-2"></i>ট্রাস্ট বিল্ডিং
+                </h3>
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-medium">
+                        <div class="flex items-start">
+                            <div class="section-number bg-green-500 mr-4">6</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Featured Brands</h4>
+                                <p class="text-gray-600 mb-3">featured_brands.blade.php - বিখ্যাত ব্র্যান্ড</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">মাঝারি প্রাধান্য</span>
+                                    <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">ব্র্যান্ড ট্রাস্ট</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low">
+                        <div class="flex items-start">
+                            <div class="section-number bg-green-500 mr-4">7</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Counter</h4>
+                                <p class="text-gray-600 mb-3">counter.blade.php - স্ট্যাটিস্টিক্স</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">নিম্ন প্রাধান্য</span>
+                                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">সোশ্যাল প্রুফ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Content -->
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold mb-4 text-gray-700">
+                    <i class="fas fa-plus text-blue-500 mr-2"></i>অতিরিক্ত কন্টেন্ট
+                </h3>
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low">
+                        <div class="flex items-start">
+                            <div class="section-number bg-blue-500 mr-4">8</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Top Selling Products</h4>
+                                <p class="text-gray-600 mb-3">top_selling_products.blade.php - সর্বাধিক বিক্রিত</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">নিম্ন প্রাধান্য</span>
+                                    <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">পপুলার</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low">
+                        <div class="flex items-start">
+                            <div class="section-number bg-blue-500 mr-4">9</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Best Selling Products</h4>
+                                <p class="text-gray-600 mb-3">best_selling_products.blade.php - সেরা বিক্রিত</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">নিম্ন প্রাধান্য</span>
+                                    <span class="bg-orange-100 text-orange-800 px-2 py-1 rounded text-sm">কোয়ালিটি</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low">
+                        <div class="flex items-start">
+                            <div class="section-number bg-blue-500 mr-4">10</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Recent Viewed</h4>
+                                <p class="text-gray-600 mb-3">recent_viewed.blade.php - সম্প্রতি দেখা</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">নিম্ন প্রাধান্য</span>
+                                    <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-sm">পার্সোনালাইজেশন</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promotional -->
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold mb-4 text-gray-700">
+                    <i class="fas fa-bullhorn text-purple-500 mr-2"></i>প্রমোশনাল
+                </h3>
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low">
+                        <div class="flex items-start">
+                            <div class="section-number bg-purple-500 mr-4">11</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Banner</h4>
+                                <p class="text-gray-600 mb-3">banner.blade.php - প্রমোশনাল ব্যানার</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">নিম্ন প্রাধান্য</span>
+                                    <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">মার্কেটিং</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low">
+                        <div class="flex items-start">
+                            <div class="section-number bg-purple-500 mr-4">12</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Promo Banner</h4>
+                                <p class="text-gray-600 mb-3">promo_banner.blade.php - বিশেষ অফার</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">নিম্ন প্রাধান্য</span>
+                                    <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-sm">অফার</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low">
+                        <div class="flex items-start">
+                            <div class="section-number bg-purple-500 mr-4">13</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Offer</h4>
+                                <p class="text-gray-600 mb-3">offer.blade.php - বিশেষ ডিসকাউন্ট</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">নিম্ন প্রাধান্য</span>
+                                    <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-sm">ডিসকাউন্ট</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Optional Sections -->
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold mb-4 text-gray-700">
+                    <i class="fas fa-ellipsis-h text-gray-500 mr-2"></i>ঐচ্ছিক সেকশন
+                </h3>
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low opacity-75">
+                        <div class="flex items-start">
+                            <div class="section-number bg-gray-500 mr-4">14</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">About Us</h4>
+                                <p class="text-gray-600 mb-3">about_us.blade.php - আমাদের সম্পর্কে</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm">ঐচ্ছিক</span>
+                                    <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm">স্টোরি</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 section-card priority-low opacity-75">
+                        <div class="flex items-start">
+                            <div class="section-number bg-gray-500 mr-4">15</div>
+                            <div class="flex-1">
+                                <h4 class="text-lg font-semibold mb-2">Quote</h4>
+                                <p class="text-gray-600 mb-3">quote.blade.php - কাস্টমার রিভিউ</p>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded text-sm">ঐচ্ছিক</span>
+                                    <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm">টেস্টিমনিয়াল</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Layout -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">ভিজ্যুয়াল লেআউট</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <div class="space-y-2">
+                    <!-- Above Fold -->
+                    <div class="bg-red-100 rounded-lg p-4 text-center">
+                        <span class="font-semibold text-red-800">1. Hero Banner</span>
+                    </div>
+                    <div class="bg-red-100 rounded-lg p-4 text-center">
+                        <span class="font-semibold text-red-800">2. Service Features</span>
+                    </div>
+                    
+                    <!-- Core Content -->
+                    <div class="bg-orange-100 rounded-lg p-4 text-center">
+                        <span class="font-semibold text-orange-800">3. Featured Categories</span>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-2">
+                        <div class="bg-yellow-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-yellow-800">4. Featured Products</span>
+                        </div>
+                        <div class="bg-yellow-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-yellow-800">5. Flash Sale</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Trust Building -->
+                    <div class="bg-green-100 rounded-lg p-4 text-center">
+                        <span class="font-semibold text-green-800">6. Featured Brands</span>
+                    </div>
+                    <div class="bg-green-100 rounded-lg p-4 text-center">
+                        <span class="font-semibold text-green-800">7. Counter</span>
+                    </div>
+                    
+                    <!-- Additional Content -->
+                    <div class="grid md:grid-cols-3 gap-2">
+                        <div class="bg-blue-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-blue-800">8. Top Selling</span>
+                        </div>
+                        <div class="bg-blue-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-blue-800">9. Best Selling</span>
+                        </div>
+                        <div class="bg-blue-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-blue-800">10. Recent Viewed</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Promotional -->
+                    <div class="grid md:grid-cols-3 gap-2">
+                        <div class="bg-purple-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-purple-800">11. Banner</span>
+                        </div>
+                        <div class="bg-purple-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-purple-800">12. Promo Banner</span>
+                        </div>
+                        <div class="bg-purple-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-purple-800">13. Offer</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Optional -->
+                    <div class="grid md:grid-cols-2 gap-2 opacity-75">
+                        <div class="bg-gray-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-gray-800">14. About Us (Optional)</span>
+                        </div>
+                        <div class="bg-gray-100 rounded-lg p-4 text-center">
+                            <span class="font-semibold text-gray-800">15. Quote (Optional)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Implementation Recommendations -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">বাস্তবায়ন সুপারিশ</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-green-600">অবশ্যই রাখুন</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-2 mt-1"></i>
+                                <span>Hero Banner (প্রথম ইমপ্রেশন)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-2 mt-1"></i>
+                                <span>Service Features (ট্রাস্ট বিল্ডিং)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-2 mt-1"></i>
+                                <span>Featured Categories (নেভিগেশন)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-2 mt-1"></i>
+                                <span>Featured Products (প্রধান পণ্য)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-green-500 mr-2 mt-1"></i>
+                                <span>Flash Sale (আর্জেন্ট সেল)</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold mb-4 text-yellow-600">বিবেচনা করুন</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-exclamation-triangle text-yellow-500 mr-2 mt-1"></i>
+                                <span>Featured Brands (ব্র্যান্ড ট্রাস্ট)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-exclamation-triangle text-yellow-500 mr-2 mt-1"></i>
+                                <span>Top Selling Products (পপুলারিটি)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-exclamation-triangle text-yellow-500 mr-2 mt-1"></i>
+                                <span>Promotional Banners (মার্কেটিং)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-exclamation-triangle text-yellow-500 mr-2 mt-1"></i>
+                                <span>Counter (সোশ্যাল প্রুফ)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="mt-6 p-4 bg-blue-50 rounded-lg">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-800">পারফরম্যান্স টিপস</h3>
+                    <ul class="space-y-1 text-sm text-gray-700">
+                        <li>• প্রথম ৫টি সেকশন সর্বোচ্চ প্রাধান্যে লোড করুন</li>
+                        <li>• ছবিগুলো অপ্টিমাইজ করুন (WebP, Lazy Loading)</li>
+                        <li>• ঐচ্ছিক সেকশনগুলো লেজি লোড করুন</li>
+                        <li>• মোবাইলে কিছু সেকশন হাইড করতে পারেন</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <div id="footer"></div>
+    
+    <script src="js/components.js"></script>
+    <script>
+        loadComponent('header', 'components/header.html');
+        loadComponent('footer', 'components/footer.html');
+    </script>
+</body>
+</html>

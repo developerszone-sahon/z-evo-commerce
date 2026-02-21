@@ -1,0 +1,27 @@
+[07-Oct-2025 07:14:37 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/winshopbd/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/winshopbd/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/winshopbd/public_html/vendor/autoload.php(22): ComposerAutoloaderInit753e73c8eeef9796420facf4bfb57683::getLoader()
+#2 /home/winshopbd/public_html/public/index.php(12): require('/home/winshopbd...')
+#3 {main}
+  thrown in /home/winshopbd/public_html/vendor/composer/platform_check.php on line 22
+[21-Jan-2026 04:09:18 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/winshopbd/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/winshopbd/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/winshopbd/public_html/vendor/autoload.php(22): ComposerAutoloaderInit753e73c8eeef9796420facf4bfb57683::getLoader()
+#2 /home/winshopbd/public_html/public/index.php(12): require('/home/winshopbd...')
+#3 {main}
+  thrown in /home/winshopbd/public_html/vendor/composer/platform_check.php on line 22
+[24-Jan-2026 00:16:41 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/winshopbd/public_html/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/winshopbd/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/winshopbd/public_html/vendor/autoload.php(22): ComposerAutoloaderInit753e73c8eeef9796420facf4bfb57683::getLoader()
+#2 /home/winshopbd/public_html/public/index.php(12): require('/home/winshopbd...')
+#3 {main}
+  thrown in /home/winshopbd/public_html/vendor/composer/platform_check.php on line 22
+[06-Feb-2026 21:03:12 UTC] PHP Warning:  symlink(): File exists in /home/winshopbd/public_html/public/murubbi.php on line 26
+[06-Feb-2026 21:03:35 UTC] PHP Warning:  symlink(): File exists in /home/winshopbd/public_html/public/murubbi.php on line 26
+[06-Feb-2026 21:03:36 UTC] PHP Warning:  symlink(): File exists in /home/winshopbd/public_html/public/murubbi.php on line 26
+[06-Feb-2026 21:03:48 UTC] PHP Warning:  symlink(): File exists in /home/winshopbd/public_html/public/murubbi.php on line 26
+[06-Feb-2026 21:03:48 UTC] PHP Warning:  symlink(): File exists in /home/winshopbd/public_html/public/murubbi.php on line 26
+[06-Feb-2026 21:03:49 UTC] PHP Warning:  symlink(): File exists in /home/winshopbd/public_html/public/murubbi.php on line 26

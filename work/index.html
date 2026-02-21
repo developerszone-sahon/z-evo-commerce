@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ইকমার্স সিস্টেম ডকুমেন্টেশন</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .sidebar-link {
+            transition: all 0.2s ease;
+        }
+        .sidebar-link:hover {
+            background-color: #4a5568;
+            padding-left: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header Include -->
+    <div id="header"></div>
+    
+    <div class="flex">
+        <!-- Sidebar -->
+        <div class="w-64 bg-gray-800 text-white min-h-screen sticky top-0">
+            <div class="p-4">
+                <h2 class="text-xl font-bold mb-6">ডকুমেন্টেশন</h2>
+                <nav class="space-y-2">
+                    <a href="#overview" class="sidebar-link block py-2 px-3 rounded">সারসংক্ষেপ</a>
+                    <a href="#installation" class="sidebar-link block py-2 px-3 rounded">ইনস্টলেশন</a>
+                    <a href="#features" class="sidebar-link block py-2 px-3 rounded">বৈশিষ্ট্যসমূহ</a>
+                    <a href="#admin-panel" class="sidebar-link block py-2 px-3 rounded">অ্যাডমিন প্যানেল</a>
+                    <a href="#frontend" class="sidebar-link block py-2 px-3 rounded">ফ্রন্টএন্ড</a>
+                    <a href="#database" class="sidebar-link block py-2 px-3 rounded">ডাটাবেস</a>
+                    <a href="#api" class="sidebar-link block py-2 px-3 rounded">API</a>
+                    <a href="#security" class="sidebar-link block py-2 px-3 rounded">নিরাপত্তা</a>
+                </nav>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="flex-1 p-8">
+            <!-- Hero Section -->
+            <section class="gradient-bg text-white rounded-lg p-8 mb-8">
+                <h1 class="text-4xl font-bold mb-4">ইকমার্স সিস্টেম ডকুমেন্টেশন</h1>
+                <p class="text-xl mb-6">লারাভেল ভিত্তিক সম্পূর্ণ ইকমার্স সমাধান</p>
+                <div class="flex space-x-4">
+                    <button class="bg-white text-purple-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                        <i class="fas fa-book mr-2"></i>শুরু করুন
+                    </button>
+                    <button class="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-purple-700 transition">
+                        <i class="fab fa-github mr-2"></i>GitHub
+                    </button>
+                </div>
+            </section>
+
+            <!-- Overview Section -->
+            <section id="overview" class="mb-12">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">সিস্টেম সারসংক্ষেপ</h2>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <h3 class="text-xl font-semibold text-gray-700">প্রযুক্তিগত স্ট্যাক</h3>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><i class="fas fa-check text-green-500 mr-2"></i>Laravel 10.x Framework</li>
+                                <li><i class="fas fa-check text-green-500 mr-2"></i>PHP 8.1+</li>
+                                <li><i class="fas fa-check text-green-500 mr-2"></i>MySQL Database</li>
+                                <li><i class="fas fa-check text-green-500 mr-2"></i>Blade Template Engine</li>
+                                <li><i class="fas fa-check text-green-500 mr-2"></i>Tailwind CSS</li>
+                            </ul>
+                        </div>
+                        <div class="space-y-4">
+                            <h3 class="text-xl font-semibold text-gray-700">মূল বৈশিষ্ট্য</h3>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><i class="fas fa-shopping-cart text-blue-500 mr-2"></i>পণ্য ব্যবস্থাপনা</li>
+                                <li><i class="fas fa-users text-blue-500 mr-2"></i>কাস্টমার ম্যানেজমেন্ট</li>
+                                <li><i class="fas fa-credit-card text-blue-500 mr-2"></i>পেমেন্ট গেটওয়ে</li>
+                                <li><i class="fas fa-truck text-blue-500 mr-2"></i>অর্ডার ম্যানেজমেন্ট</li>
+                                <li><i class="fas fa-chart-line text-blue-500 mr-2"></i>রিপোর্টিং</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Grid -->
+            <section id="features" class="mb-12">
+                <h2 class="text-3xl font-bold mb-6 text-gray-800">বৈশিষ্ট্যসমূহ</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Card Component -->
+                    <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                        <div class="text-blue-500 text-3xl mb-4">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">অ্যাডমিন প্যানেল</h3>
+                        <p class="text-gray-600 mb-4">সম্পূর্ণ ফিচার সমৃদ্ধ অ্যাডমিন ড্যাশবোর্ড যা সমস্ত সিস্টেম ব্যবস্থাপনার জন্য</p>
+                        <a href="admin-panel.html" class="text-blue-500 hover:text-blue-700 font-semibold">
+                            বিস্তারিত <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                        <div class="text-green-500 text-3xl mb-4">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">ইকমার্স</h3>
+                        <p class="text-gray-600 mb-4">পণ্য ক্যাটালগ, শপিং কার্ট, চেকআউট এবং অর্ডার ব্যবস্থাপনা</p>
+                        <a href="ecommerce.html" class="text-green-500 hover:text-green-700 font-semibold">
+                            বিস্তারিত <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                        <div class="text-purple-500 text-3xl mb-4">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">ক্যাম্পেইন</h3>
+                        <p class="text-gray-600 mb-4">মার্কেটিং ক্যাম্পেইন এবং ল্যান্ডিং পেজ ব্যবস্থাপনা</p>
+                        <a href="campaigns.html" class="text-purple-500 hover:text-purple-700 font-semibold">
+                            বিস্তারিত <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                        <div class="text-yellow-500 text-3xl mb-4">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">পেমেন্ট</h3>
+                        <p class="text-gray-600 mb-4">bKash, Shurjopay সহ একাধিক পেমেন্ট গেটওয়ে সমর্থন</p>
+                        <a href="payments.html" class="text-yellow-600 hover:text-yellow-800 font-semibold">
+                            বিস্তারিত <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-6 card-hover">
+                        <div class="text-red-500 text-3xl mb-4">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">রিপোর্টিং</h3>
+                        <p class="text-gray-600 mb-4">বিস্তারিত সেলস রিপোর্ট এবং অ্যানালিটিক্স</p>
+                        <a href="reports.html" class="text-red-500 hover:text-red-700 font-semibold">
+                            বিস্তারিত <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+
+                    <div class="bg-indigo-500 text-white rounded-lg shadow-md p-6 card-hover">
+                        <div class="text-3xl mb-4">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">নিরাপত্তা</h3>
+                        <p class="text-gray-100 mb-4">অ্যাডমিন অ্যাক্সেস কন্ট্রোল, IP ব্লকিং এবং আরও অনেক কিছু</p>
+                        <a href="security.html" class="text-white hover:text-gray-200 font-semibold">
+                            বিস্তারিত <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Installation Section -->
+            <section id="installation" class="mb-12">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">ইনস্টলেশন গাইড</h2>
+                    <div class="space-y-6">
+                        <div class="border-l-4 border-blue-500 pl-4">
+                            <h3 class="text-xl font-semibold mb-2">ধাপ ১: রিকোয়ারমেন্ট</h3>
+                            <div class="bg-gray-100 p-4 rounded font-mono text-sm">
+                                <p>PHP >= 8.1</p>
+                                <p>MySQL >= 5.7</p>
+                                <p>Composer</p>
+                                <p>Node.js & NPM (অপশনাল)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="border-l-4 border-green-500 pl-4">
+                            <h3 class="text-xl font-semibold mb-2">ধাপ ২: ইনস্টলেশন</h3>
+                            <div class="bg-gray-900 text-green-400 p-4 rounded font-mono text-sm">
+                                <p>git clone [repository-url]</p>
+                                <p>cd project-directory</p>
+                                <p>composer install</p>
+                                <p>cp .env.example .env</p>
+                                <p>php artisan key:generate</p>
+                                <p>php artisan migrate</p>
+                                <p>php artisan db:seed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <!-- Footer Include -->
+    <div id="footer"></div>
+
+    <!-- JavaScript -->
+    <script src="js/components.js"></script>
+    <script>
+        // Load components
+        loadComponent('header', 'components/header.html');
+        loadComponent('footer', 'components/footer.html');
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

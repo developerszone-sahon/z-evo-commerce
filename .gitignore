@@ -1,0 +1,507 @@
+# Laravel
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+
+# Laravel specific
+/bootstrap/cache/*.php
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/public/uploads/*
+!public/uploads/.gitkeep
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Laravel Mix
+/public/mix-manifest.json
+
+# Laravel Telescope
+/telescope
+
+# Laravel Horizon
+/horizon
+
+# Laravel Nova
+/nova
+
+# Laravel Spark
+/spark
+
+# Laravel Forge
+/forge
+
+# Laravel Envoyer
+/envoyer
+
+# Laravel Vapor
+/vapor
+
+# Laravel Octane
+/octane
+
+# Laravel Sanctum
+/sanctum
+
+# Laravel Jetstream
+/jetstream
+
+# Laravel Breeze
+/breeze
+
+# Laravel Fortify
+/fortify
+
+# Laravel Cashier
+/cashier
+
+# Laravel Scout
+/scout
+
+# Laravel Passport
+/passport
+
+# Laravel Socialite
+/socialite
+
+# Laravel Echo
+/echo
+
+# Laravel Queue
+/queue
+
+# Laravel Schedule
+/schedule
+
+# Laravel Task Scheduling
+/task-scheduling
+
+# Laravel Broadcasting
+/broadcasting
+
+# Laravel Events
+/events
+
+# Laravel Listeners
+/listeners
+
+# Laravel Jobs
+/jobs
+
+# Laravel Mail
+/mail
+
+# Laravel Notifications
+/notifications
+
+# Laravel Policies
+/policies
+
+# Laravel Gates
+/gates
+
+# Laravel Middleware
+/middleware
+
+# Laravel Providers
+/providers
+
+# Laravel Facades
+/facades
+
+# Laravel Contracts
+/contracts
+
+# Laravel Collections
+/collections
+
+# Laravel Helpers
+/helpers
+
+# Laravel Macros
+/macros
+
+# Laravel Mixins
+/mixins
+
+# Laravel Traits
+/traits
+
+# Laravel Interfaces
+/interfaces
+
+# Laravel Abstracts
+/abstracts
+
+# Laravel Exceptions
+/exceptions
+
+# Laravel Validators
+/validators
+
+# Laravel Sanitizers
+/sanitizers
+
+# Laravel Transformers
+/transformers
+
+# Laravel Resources
+/resources
+
+# Laravel API Resources
+/api-resources
+
+# Laravel Form Requests
+/form-requests
+
+# Laravel View Composers
+/view-composers
+
+# Laravel View Creators
+/view-creators
+
+# Laravel View Share
+/view-share
+
+# Laravel View Cache
+/view-cache
+
+# Laravel Route Cache
+/route-cache
+
+# Laravel Config Cache
+/config-cache
+
+# Laravel Application Cache
+/application-cache
+
+# Laravel Framework Cache
+/framework-cache
+
+# Laravel Session Cache
+/session-cache
+
+# Laravel Cache
+/cache
+
+# Laravel Temp
+/temp
+
+# Laravel Tmp
+/tmp
+
+# Laravel Uploads
+/uploads
+
+# Laravel Storage
+/storage
+
+# Laravel Public Storage
+/public/storage
+
+# Laravel Private Storage
+/storage/app
+
+# Laravel Framework Storage
+/storage/framework
+
+# Laravel Logs Storage
+/storage/logs
+
+# Laravel Cache Storage
+/storage/framework/cache
+
+# Laravel Sessions Storage
+/storage/framework/sessions
+
+# Laravel Views Storage
+/storage/framework/views
+
+# Laravel Testing
+/tests
+
+# Laravel Feature Tests
+/tests/Feature
+
+# Laravel Unit Tests
+/tests/Unit
+
+# Laravel Browser Tests
+/tests/Browser
+
+# Laravel Dusk Tests
+/tests/Dusk
+
+# Laravel Console Tests
+/tests/Console
+
+# Laravel Database Tests
+/tests/Database
+
+# Laravel HTTP Tests
+/tests/Http
+
+# Laravel Integration Tests
+/tests/Integration
+
+# Laravel Performance Tests
+/tests/Performance
+
+# Laravel Security Tests
+/tests/Security
+
+# Laravel API Tests
+/tests/Api
+
+# Laravel Web Tests
+/tests/Web
+
+# Laravel Mobile Tests
+/tests/Mobile
+
+# Laravel Desktop Tests
+/tests/Desktop
+
+# Laravel CLI Tests
+/tests/CLI
+
+# Laravel Service Tests
+/tests/Services
+
+# Laravel Repository Tests
+/tests/Repositories
+
+# Laravel Model Tests
+/tests/Models
+
+# Laravel Controller Tests
+/tests/Controllers
+
+# Laravel Middleware Tests
+/tests/Middleware
+
+# Laravel Provider Tests
+/tests/Providers
+
+# Laravel Facade Tests
+/tests/Facades
+
+# Laravel Contract Tests
+/tests/Contracts
+
+# Laravel Collection Tests
+/tests/Collections
+
+# Laravel Helper Tests
+/tests/Helpers
+
+# Laravel Macro Tests
+/tests/Macros
+
+# Laravel Mixin Tests
+/tests/Mixins
+
+# Laravel Trait Tests
+/tests/Traits
+
+# Laravel Interface Tests
+/tests/Interfaces
+
+# Laravel Abstract Tests
+/tests/Abstracts
+
+# Laravel Exception Tests
+/tests/Exceptions
+
+# Laravel Validator Tests
+/tests/Validators
+
+# Laravel Sanitizer Tests
+/tests/Sanitizers
+
+# Laravel Transformer Tests
+/tests/Transformers
+
+# Laravel Resource Tests
+/tests/Resources
+
+# Laravel API Resource Tests
+/tests/ApiResources
+
+# Laravel Form Request Tests
+/tests/FormRequests
+
+# Laravel View Composer Tests
+/tests/ViewComposers
+
+# Laravel View Creator Tests
+/tests/ViewCreators
+
+# Laravel View Share Tests
+/tests/ViewShare
+
+# Laravel View Cache Tests
+/tests/ViewCache
+
+# Laravel Route Cache Tests
+/tests/RouteCache
+
+# Laravel Config Cache Tests
+/tests/ConfigCache
+
+# Laravel Application Cache Tests
+/tests/ApplicationCache
+
+# Laravel Framework Cache Tests
+/tests/FrameworkCache
+
+# Laravel Session Cache Tests
+/tests/SessionCache
+
+# Laravel Cache Tests
+/tests/Cache
+
+# Laravel Temp Tests
+/tests/Temp
+
+# Laravel Tmp Tests
+/tests/Tmp
+
+# Laravel Upload Tests
+/tests/Uploads
+
+# Laravel Storage Tests
+/tests/Storage
+
+# Laravel Public Storage Tests
+/tests/PublicStorage
+
+# Laravel Private Storage Tests
+/tests/PrivateStorage
+
+# Laravel Framework Storage Tests
+/tests/FrameworkStorage
+
+# Laravel Logs Storage Tests
+/tests/LogsStorage
+
+# Laravel Cache Storage Tests
+/tests/CacheStorage
+
+# Laravel Sessions Storage Tests
+/tests/SessionsStorage
+
+# Laravel Views Storage Tests
+/tests/ViewsStorage
+
+# ZombieCoder AI System
+logs/
+*.pid
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.mypy_cache
+.pytest_cache
+.hypothesis

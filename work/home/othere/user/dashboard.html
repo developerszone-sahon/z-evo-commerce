@@ -1,0 +1,2276 @@
+<!doctype html>
+<html lang="en" itemscope itemtype="http://schema.org/WebPage">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title> Visermart - Dashboard</title>
+    <meta name="title" Content="Visermart - Dashboard">
+    <meta name="description" content="Build your dream e-commerce store with ViserMart, a feature-packed platform offering, secure payments, and customizable designs to scale your business effortlessly.">
+    <meta name="keywords" content="ViserMart,online shopping platform,e-commerce solution,shopping cart system,customizable e-commerce platform,secure payment gateway,e-commerce script,Envato marketplace,Laravel e-commerce,modern online store">
+    <link rel="shortcut icon" href="https://script.viserlab.com/visermart/demo/assets/images/logo_icon/favicon.png" type="image/x-icon">
+    <link rel="canonical" href="https://script.viserlab.com/visermart/demo/user/dashboard" />
+
+        
+    <link rel="apple-touch-icon" href="https://script.viserlab.com/visermart/demo/assets/images/logo_icon/logo.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Visermart - Dashboard">
+    
+    <meta itemprop="name" content="Visermart - Dashboard">
+    <meta itemprop="description" content="Build your dream e-commerce store with ViserMart, a feature-packed platform offering, secure payments, and customizable designs to scale your business effortlessly.">
+    <meta itemprop="image" content="https://script.viserlab.com/visermart/demo/assets/images/seo/6772686179dbb1735551073.png">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ViserMart - Ultimate Online Shopping Platform for Seamless E-Commerce Solutions">
+    <meta property="og:description" content="Discover ViserMart, the all-in-one online shopping platform for creating modern e-commerce websites. Packed with powerful features, secure payment gateways, and customizable themes to elevate your online store.">
+    <meta property="og:image" content="https://script.viserlab.com/visermart/demo/assets/images/seo/6772686179dbb1735551073.png">
+
+    <meta property="og:image:type" content="image/png">
+        <meta property="og:image:width" content="1180">
+    <meta property="og:image:height" content="600">
+    <meta property="og:url" content="https://script.viserlab.com/visermart/demo/user/dashboard">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <link type="image/x-icon" href="https://script.viserlab.com/visermart/demo/assets/images/logo_icon/favicon.png" rel="shortcut icon">
+    <link rel="stylesheet" href="https://script.viserlab.com/visermart/demo/assets/global/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://script.viserlab.com/visermart/demo/assets/global/css/all.min.css">
+    <link rel="stylesheet" href="https://script.viserlab.com/visermart/demo/assets/global/css/line-awesome.min.css">
+        <script src="https://script.viserlab.com/visermart/demo/assets/templates/basic/js/lazyload.js"></script>
+    <link rel="stylesheet" href="https://script.viserlab.com/visermart/demo/assets/templates/basic/css/main.css">
+    <link rel="stylesheet" href="https://script.viserlab.com/visermart/demo/assets/templates/basic/css/color.php?color=f3532b">
+        <link href="https://script.viserlab.com/visermart/demo/assets/templates/basic/css/user-dashboard.css" rel="stylesheet">
+    <style>
+        .header-bottom {
+            background-color: #f3532b
+        }
+
+        .menu li a.active {
+            background-color: #ffffff33;
+        }
+    </style>
+    <link href="https://script.viserlab.com/visermart/demo/assets/templates/basic/css/custom.css" rel="stylesheet">
+</head>
+
+
+<body>
+    <div class="body-overlay" id="body-overlay"></div>
+    <div class="overlay"></div>
+<div class="preloader">
+    <img src="https://script.viserlab.com/visermart/demo/assets/images/logo_icon/preloader.gif" alt="preloader" width="100">
+    <h6 class="preloader-title"><span>Visermart</span></h6>
+</div>
+
+        <div class="header-area bg-white">
+          <div class="header-top d-none d-md-block bg-white">
+        <div class="container">
+            <div class="header-top-wrap d-flex flex-wrap justify-content-between align-items-center">
+                                    <div class="nav--links">
+                   <ul>
+                              <li><a href="https://script.viserlab.com/visermart/demo/track-order">Track Order</a></li>
+                      </ul>
+      </div>
+                    <div class="predefined-widgets d-flex gap-2 align-items-center py-2">
+            <div class="d-none d-lg-block">
+            <div class="dropdown dropdown--lang">
+        <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <img class="dropdown-flag lazyload"
+                src="https://script.viserlab.com/visermart/demo/assets/images/language/67076f5911ee81728540505.png"
+                alt="image">
+            <span>English</span>
+        </button>
+
+        <div class="dropdown-menu">
+                                                                                <a class="dropdown-item" href="https://script.viserlab.com/visermart/demo/change/bn">
+                    <img class="dropdown-flag lazyload"
+                        src="https://script.viserlab.com/visermart/demo/assets/images/language/676d4c1f378d31735216159.png"
+                        alt="country">
+                    <span>Bangla</span>
+                </a>
+                                            <a class="dropdown-item" href="https://script.viserlab.com/visermart/demo/change/hi">
+                    <img class="dropdown-flag lazyload"
+                        src="https://script.viserlab.com/visermart/demo/assets/images/language/676d4c5f270751735216223.png"
+                        alt="country">
+                    <span>Hindi</span>
+                </a>
+                    </div>
+    </div>
+        </div>
+    
+
+            <div class="position-relative user-dropdown-wrapper">
+    <button type="button" class="user-account  user-dropdown-btn  button" >
+        <span class="icon">
+            <i class="las la-user"></i>
+        </span>
+                    <span>My Account <span class="ms-1"><i class="la la-angle-down"></i></span> </span>
+            </button>
+
+            <div class="before-dropdown-menu">
+            <ul class="login-user-menu">
+                <li>
+                    <a href="https://script.viserlab.com/visermart/demo/user/dashboard" class="active"> <i class="las la-home"></i>Dashboard</a>
+                </li>
+
+                <li>
+                    <a href="https://script.viserlab.com/visermart/demo/user/orders" class=""><i class="las la-list"></i>Orders</a>
+                </li>
+
+                <li>
+                    <a href="https://script.viserlab.com/visermart/demo/user/profile-setting" class=""><i class="las la-user-alt"></i>Profile</a>
+                </li>
+
+                <li>
+                    <a href="https://script.viserlab.com/visermart/demo/user/change-password" class=""><i class="las la-key"></i>Change Password</a>
+                </li>
+
+                <li>
+                    <a href="https://script.viserlab.com/visermart/demo/user/logout"><i class="la la-sign-out"></i>Sign Out</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    </div>
+                            </div>
+        </div>
+    </div>
+          <div class="header-middle">
+        <div class="container">
+            <div class="d-flex justify-content-between header-wrapper middle-menu-lsw">
+                                                            <div class="logo">
+    <a href="https://script.viserlab.com/visermart/demo">
+        <img src="https://script.viserlab.com/visermart/demo/assets/images/logo_icon/logo_dark.png" alt="logo">
+    </a>
+</div>
+                                                                                                                                            <div class="header-search-wrapper">
+                            <form action="https://script.viserlab.com/visermart/demo/products" method="GET" class="header-search-form me-auto  w-100 ">
+                                <div class="header-form-group">
+                                    <button type="button" class="search-close-btn"><i class="las la-arrow-up"></i></button>
+                                    <input type="text" class="form--control" name="search" value="" placeholder="I am shopping for...">
+                                </div>
+                                <button class="icon" type="submit"><i class="las la-search"></i></button>
+                            </form>
+                        </div>
+                        <button type="button" class="header-search-btn"><i class="las la-search"></i></button>
+                                                                                                                                            
+                                                    <ul class="list list--row option-list-wrapper justify-content-center justify-content-md-end option-list d-flex align-items-center">
+                                                                                                            <li class="d-none d-lg-block">
+                                            <a href="https://script.viserlab.com/visermart/demo/compare-products" class="ecommerce">
+                                                <span class="ecommerce__icon">
+                                                    <i class="las la-exchange-alt"></i>
+                                                    <span class="ecommerce__is compare-count d-none"></span>
+                                                </span>
+                                                <span class="ecommerce__text">Compare</span>
+                                            </a>
+                                        </li>
+                                    
+                                                                        
+                                    
+                                    
+                                                                                                        
+                                                                            <li class="d-none d-lg-block">
+                                            <a href="javascript:void(0)" class="ecommerce wish-button">
+                                                <span class="ecommerce__icon">
+                                                    <i class="las la-heart"></i>
+                                                    <span class="ecommerce__is wishlist-count d-none"></span>
+                                                </span>
+                                                <span class="ecommerce__text">Wishlist</span>
+                                            </a>
+                                        </li>
+                                                                        
+                                    
+                                    
+                                                                                                        
+                                                                        
+                                                                                                                        <li>
+                                                <div class="dropdown notification-dropdown">
+    <button type="button" class="primary--layer ecommerce" data-bs-toggle="dropdown" data-display="static" aria-haspopup="true" aria-expanded="false" id="noti-button">
+        <span class="ecommerce__icon">
+            <i class="las la-bell "></i>
+                    </span>
+        <span class="ecommerce__text">Notification</span>
+    </button>
+
+    <div class="dropdown-menu dropdown-menu--md dropdown-menu-right">
+
+                <div class="notification-inner_body">
+            
+                                <div class="empty-message-card">
+        <div class="empty-thumb">
+            <img src="https://script.viserlab.com/visermart/demo/assets/images/empty_list.png" alt="image">
+        </div>
+                    <p class="text-center text-muted">You have 0  unread notifications</p>
+            </div>
+
+                    </div>
+            </div>
+</div>
+                                            </li>
+                                                                            
+                                    
+                                                                    
+                            </ul>
+                                                                        </div>
+        </div>
+    </div>
+
+
+          <div class="header-bottom ">
+        <div class="container">
+            <div class="row g-0">
+                <div class="header-bottom-wrapper primary-menu-clw">
+
+                    <button class="primary-menu-button d-lg-none">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+
+                                                                        <div class="d-none d-lg-block view-category-wrapper">
+                                <div class="view-category">
+                                    <div class="menu-category-btn" >
+                                        <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" x="0" y="0" viewBox="0 0 24 24" style="enable-background:new 0 0 512 512" xml:space="preserve" class="">
+    <g>
+        <path fill="#ffffff" fill-rule="evenodd"
+            d="m20.272 3.261.021.022.424.424.022.021c.378.378.693.693.93.972.246.29.45.59.568.95a2.75 2.75 0 0 1 0 1.7c-.117.36-.322.66-.569.95-.236.279-.551.594-.93.972l-.02.021-.425.424-.021.022c-.378.378-.693.693-.972.93-.29.246-.59.45-.95.568a2.75 2.75 0 0 1-1.7 0c-.36-.117-.66-.322-.95-.569-.279-.236-.594-.552-.972-.93l-.021-.02-.424-.425-.022-.021a17.822 17.822 0 0 1-.93-.972c-.246-.29-.45-.59-.568-.95a2.75 2.75 0 0 1 0-1.7c.117-.36.322-.66.569-.95.236-.279.551-.594.93-.972l.02-.021.425-.424.021-.022c.378-.378.693-.693.972-.93.29-.246.59-.45.95-.568a2.75 2.75 0 0 1 1.7 0c.36.117.66.322.95.569.279.236.594.551.972.93zM6.17 2.25h.66c.535 0 .98 0 1.345.03.38.03.736.098 1.073.27A2.75 2.75 0 0 1 10.45 3.75c.172.338.24.694.27 1.074.03.364.03.81.03 1.344v.661c0 .535 0 .98-.03 1.345-.03.38-.098.736-.27 1.073a2.75 2.75 0 0 1-1.202 1.202c-.337.172-.693.24-1.073.27-.365.03-.81.03-1.345.03h-.66c-.535 0-.98 0-1.345-.03-.38-.03-.736-.098-1.073-.27A2.75 2.75 0 0 1 2.55 9.248c-.172-.337-.24-.693-.27-1.073-.03-.365-.03-.81-.03-1.345v-.66c0-.535 0-.98.03-1.345.03-.38.098-.736.27-1.074A2.75 2.75 0 0 1 3.752 2.55c.337-.172.693-.24 1.073-.27.365-.03.81-.03 1.345-.03zm.03 11h-.03c-.535 0-.98 0-1.345.03-.38.03-.736.098-1.073.27A2.75 2.75 0 0 0 2.55 14.75c-.172.338-.24.694-.27 1.074-.03.365-.03.81-.03 1.345v.66c0 .535 0 .98.03 1.345.03.38.098.736.27 1.073a2.75 2.75 0 0 0 1.202 1.202c.337.172.693.24 1.073.27.365.03.81.03 1.344.03h.661c.535 0 .98 0 1.345-.03.38-.03.736-.098 1.073-.27a2.75 2.75 0 0 0 1.202-1.202c.172-.337.24-.694.27-1.073.03-.365.03-.81.03-1.345v-.66c0-.535 0-.98-.03-1.345-.03-.38-.098-.736-.27-1.074a2.75 2.75 0 0 0-1.202-1.201c-.337-.172-.693-.24-1.073-.27-.365-.03-.81-.03-1.345-.03H6.8zm10.97 0h.66c.535 0 .98 0 1.345.03.38.03.736.098 1.074.27a2.75 2.75 0 0 1 1.201 1.201c.172.338.24.694.27 1.074.03.365.03.81.03 1.345v.66c0 .535 0 .98-.03 1.345-.03.38-.098.736-.27 1.073a2.75 2.75 0 0 1-1.202 1.202c-.337.172-.693.24-1.073.27-.364.03-.81.03-1.344.03h-.661c-.535 0-.98 0-1.345-.03-.38-.03-.736-.098-1.074-.27a2.75 2.75 0 0 1-1.201-1.202c-.172-.337-.24-.694-.27-1.073-.03-.365-.03-.81-.03-1.345v-.66c0-.535 0-.98.03-1.345.03-.38.098-.736.27-1.074a2.75 2.75 0 0 1 1.201-1.201c.338-.172.694-.24 1.074-.27.365-.03.81-.03 1.345-.03z"
+            clip-rule="evenodd" opacity="1" data-original="#000000">
+        </path>
+    </g>
+</svg>
+                                        Categories                                    </div>
+                                </div>
+
+                                <div class="category-dropdown-menu">
+                                    <div class="left-site-category active">
+    <div class="category-dropdown">
+        <ul class="list-inline mega-menu vertical-megamenu">
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/fashion-apparel" class="nav-link menu-item  dropdown has-submenu ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dd3d597971730272573.png" alt="icon">
+                            </span>
+                                                Fashion &amp; Apparel
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                                                        <ul class="list-inline categories__mega-menu-wrap categories__mega-menu d-none d-lg-block">
+                                <li>
+                                    <div class="categories__mega-menu-content">
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/mens-fashion">Mens Fashion</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/clothing">Clothing</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/shirts">Shirts</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/pants">Pants</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/jackets">Jackets</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/suits">Suits</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/activewear">Activewear</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/t-shirts">T-shirts</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/shoes">Shoes</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/casual-shoes">Casual</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/formal-shoes">Formal</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/sports-shoes">Sports</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/mens-watches">Watches</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/mens-sunglasses">Sunglasses</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/wallets">Wallets</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/womens-fashion">Women’s Fashion</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/womens-clothing">Clothing</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/womens-dresses">Dresses</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/women-tops">Tops</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/women-skirts">Skirts</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/women-pants">Pants</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/womens-shoes">Shoes</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/women-heel-shoes">Heels</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/women-flats-shoes">Flats</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/women-sports">Sports</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/womens-bags">Bags</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/jewelry">Jewelry</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/scarves">Scarves</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/womens-sunglasses">Sunglasses</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/kids-fashion">Kids Fashion</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/kids-clothing">Clothing</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/boys">Boys</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/girls">Girls</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/infants">Infants</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/kids-shoes">Shoes</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/slipper">Slipper</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/kids-school-shoes">School Shoes</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/ethnic-wear">Ethnic Wear</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/sarees">Sarees</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/kurtas">Kurtas</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/abayas">Abayas</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/kaftans">Kaftans</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/mens-waist-court">Men&#039;s Waist Court</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                            </div>
+                                </li>
+                            </ul>
+                                                            </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/jewelry-ornaments" class="nav-link menu-item ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dcc2db7681730272450.png" alt="icon">
+                            </span>
+                                                Jewelry &amp; Ornaments
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                    </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/gifts-special-occasions" class="nav-link menu-item ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dd24e79661730272548.png" alt="icon">
+                            </span>
+                                                Gifts &amp; Special Occasions
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                    </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/books-stationary" class="nav-link menu-item ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dd14115261730272532.png" alt="icon">
+                            </span>
+                                                Books &amp; Stationary
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                    </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/stationery-office-supplies" class="nav-link menu-item ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dcfdc11171730272509.png" alt="icon">
+                            </span>
+                                                Stationery &amp; Office Supplies
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                    </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/automobile-accessories" class="nav-link menu-item ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dcefe2e5c1730272495.png" alt="icon">
+                            </span>
+                                                Automobile &amp; Accessories
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                    </li>
+                            <li class="fluid-menu dropdown  has-submenu">
+                    <a href="https://script.viserlab.com/visermart/demo/products/travel-luggage" class="nav-link menu-item  dropdown has-submenu ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dcd290bd71730272466.png" alt="icon">
+                            </span>
+                                                Travel &amp; Luggage
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                                                        <ul class="list-inline sub-menu">
+                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/backpacks">Backpacks</a></li>
+                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/luggage">Luggage</a></li>
+                                                            </ul>
+                                                            </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/sports-outdoors" class="nav-link menu-item  dropdown has-submenu ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dc84ca3521730272388.png" alt="icon">
+                            </span>
+                                                Sports &amp; Outdoors
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                                                        <ul class="list-inline categories__mega-menu-wrap categories__mega-menu d-none d-lg-block">
+                                <li>
+                                    <div class="categories__mega-menu-content">
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/outdoor-gear">Outdoor Gear</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/tents">Tents</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/sleeping-bags">Sleeping Bags</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/sports-equipment">Sports Equipment</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/cycling-scooters">Cycling &amp; Scooters</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/water-sports">Water Sports</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/sports-active-wear">Activewear</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                            </div>
+                                </li>
+                            </ul>
+                                                            </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/gadgets-electronics" class="nav-link menu-item  dropdown has-submenu ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dc99ca78d1730272409.png" alt="icon">
+                            </span>
+                                                Gadgets &amp; Electronics
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                                                        <ul class="list-inline categories__mega-menu-wrap categories__mega-menu d-none d-lg-block">
+                                <li>
+                                    <div class="categories__mega-menu-content">
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/smartphones-and-accessories">Smartphones &amp; Accessories</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/smartphones">Smartphones</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/phone-cases">Phone Cases</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/chargers">Chargers</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/wearable-tech">Wearable Tech</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/fitness-band">Fitness Band</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/smartwatch">Smartwatch</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/audio">Audio</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/headphones">Headphones</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/earbuds">Earbuds</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/speakers">Speakers</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/computing-accessories">Computing &amp; Accessories</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/laptops">Laptops</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/keyboards">Keyboards</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/mouse">Mouse</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/home-entertainment">Home Entertainment</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/tvs">TVs</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/streaming-devices">Streaming Devices</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/tablets">Tablets</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/cameras-photography">Cameras &amp; Photography</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/dslrs">DSLRs</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/action-cameras">Action Cameras</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/camera-accessories">Camera Accessories</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/feature-phones">Feature Phones</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                            </div>
+                                </li>
+                            </ul>
+                                                            </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/health-wellness" class="nav-link menu-item  dropdown has-submenu ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dc70e81d41730272368.png" alt="icon">
+                            </span>
+                                                Health &amp; Wellness
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                                                        <ul class="list-inline categories__mega-menu-wrap categories__mega-menu d-none d-lg-block">
+                                <li>
+                                    <div class="categories__mega-menu-content">
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/fitness-exercise">Fitness &amp; Exercise</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/yoga-mats">Yoga Mats</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/dumbbells">Dumbbells</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/resistance-bands">Resistance Bands</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/fitness-trackers">Fitness Trackers</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/smartwatches">Smartwatches</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/vitamins-and-supplements">Vitamins &amp; Supplements</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/protein-powders">Protein Powders</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/multivitamins">Multivitamins</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/herbal-supplements">Herbal Supplements</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/personal-care-devices">Personal Care Devices</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/massagers">Massagers</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/hair-removal-tools">Hair Removal Tools</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/thermometers">Thermometers</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/meditation-relaxation">Meditation &amp; Relaxation</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/essential-oils">Essential Oils</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/stress-relief-products">Stress Relief Products</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/scented-candles">Scented Candles</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                            </div>
+                                </li>
+                            </ul>
+                                                            </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/home-living" class="nav-link menu-item  dropdown has-submenu ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dc16a0fd31730272278.png" alt="icon">
+                            </span>
+                                                Home &amp; Living
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                                                        <ul class="list-inline categories__mega-menu-wrap categories__mega-menu d-none d-lg-block">
+                                <li>
+                                    <div class="categories__mega-menu-content">
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/furniture">Furniture</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/living-room-furniture">Living Room</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/living-room-sofas">Sofas</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/coffee-tables">Coffee Tables</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/bedroom-furniture">Bedroom</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/beds">Beds</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/wardrobes">Wardrobes</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/office-furniture">Office Furniture</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/desks">Desks</a></li>
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/chairs">Chairs</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/home-decor">Home Decor</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/wall-art">Wall Art</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/lighting">Lighting</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/rugs-and-carpets">Rugs &amp; Carpets</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/curtains">Curtains</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/bedding-linens">Bedding &amp; Linens</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/bedsheets">Bedsheets</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/duvets">Duvets</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/pillow-covers">Pillow Covers</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/towels">Towels</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/kitchenware-dining">Kitchenware &amp; Dining</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/cookware">Cookware</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/dinnerware">Dinnerware</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/glassware">Glassware</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/storage-and-organization">Storage &amp; Organization</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/baskets">Baskets</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/shelves">Shelves</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/cabinets">Cabinets</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/home-appliances">Home Appliances</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/kitchen-appliances">Kitchen Appliances</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/microwaves">Microwaves</a></li>
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/cleaning-appliances">Cleaning Appliances</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                            </div>
+                                </li>
+                            </ul>
+                                                            </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/beauty-personal-care" class="nav-link menu-item  dropdown has-submenu ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dcae7f50d1730272430.png" alt="icon">
+                            </span>
+                                                Beauty &amp; Personal Care
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                                                        <ul class="list-inline categories__mega-menu-wrap categories__mega-menu d-none d-lg-block">
+                                <li>
+                                    <div class="categories__mega-menu-content">
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/skincare">Skincare</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/moisturizers">Moisturizers</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/serums">Serums</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/sunscreen">Sunscreen</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/cleansers">Cleansers</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/haircare">Haircare</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/shampoos">Shampoos</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/conditioners">Conditioners</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/hair-treatments">Hair Treatments</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/makeup">Makeup</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/lipsticks">Lipsticks</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/eye-makeup">Eye Makeup</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/blushes">Blushes</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/fragrances">Fragrances</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/perfumes">Perfumes</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/deodorants">Deodorants</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/body-mists">Body Mists</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/personal-hygiene">Personal Hygiene</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/bath-and-body">Bath &amp; Body</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/feminine-care">Feminine Care</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/oral-care">Oral Care</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                                    <div class="categories__mega-menu-list">
+                                                <h5 class="categories__mega-menu-title">
+                                                    <a href="https://script.viserlab.com/visermart/demo/products/mens-grooming">Men’s Grooming</a>
+                                                </h5>
+
+                                                                                                    <ul class="list-inline cate__mega-menu-list">
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/shaving">Shaving</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/beard-care">Beard Care</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                                    <li><a href="https://script.viserlab.com/visermart/demo/products/hair-styling">Hair Styling</a>
+                                                                                                                                    <ul class="categories__mega-submenu">
+                                                                                                                                            </ul>
+                                                                                                                            </li>
+                                                                                                            </ul>
+                                                                                            </div>
+                                                                            </div>
+                                </li>
+                            </ul>
+                                                            </li>
+                            <li class="fluid-menu ">
+                    <a href="https://script.viserlab.com/visermart/demo/products/toys-baby-products" class="nav-link menu-item ">
+                                                    <span class="menu-item-icon">
+                                <img src="https://script.viserlab.com/visermart/demo/assets/images/category/icons/6721dd30aba941730272560.png" alt="icon">
+                            </span>
+                                                Toys &amp; Baby Products
+
+                        <span class="menu-item-arrowicon">
+                            <i class="las la-angle-right"></i>
+                        </span>
+                    </a>
+
+                                    </li>
+                    </ul>
+    </div>
+</div>
+                                </div>
+                            </div>
+                        
+                                                                                                <ul class="menu d-none d-lg-flex">
+            <li><a href="https://script.viserlab.com/visermart/demo" class="">Home</a></li>
+            <li><a href="https://script.viserlab.com/visermart/demo/products" class="">Products</a></li>
+            <li><a href="https://script.viserlab.com/visermart/demo/about-us" class="">About Us</a></li>
+            <li><a href="https://script.viserlab.com/visermart/demo/categories" class="">All Categories</a></li>
+            <li><a href="https://script.viserlab.com/visermart/demo/contact" class="">Contact</a></li>
+    </ul>
+                        
+                                                                    
+                                                    <div class="action-btn-inner d-flex">
+                                                                                                            <div class="cart-icon-design">
+                                            <button class="button cart-button flex-shrink-0"  >
+                                                <i class="las la-shopping-bag"></i>
+                                                <span class="flex-shrink-0">
+                                                    <span class="amount d-block">$<span class="cartSubtotal">0</span></span>
+                                                    <span class="items d-block">(<span class="cartItemCount">0</span>) items</span>
+                                                </span>
+                                            </button>
+                                        </div>
+                                                                                                </div>
+                                                            </div>
+            </div>
+        </div>
+    </div>
+
+
+      </div>
+
+ <ul class="list list--row mobile-menu-icons justify-content-center justify-content-md-end option-list d-lg-none d-flex">
+    <li>
+        <a href="https://script.viserlab.com/visermart/demo/categories" class="ecommerce" id="cate-button">
+            <span class="ecommerce__icon">
+                <img src="https://script.viserlab.com/visermart/demo/assets/images/svg/category.svg" alt="">
+            </span>
+            <span class="ecommerce__text">Category</span>
+        </a>
+    </li>
+
+            <li>
+            <a href="javascript:void(0)" class="ecommerce wish-button">
+                <span class="ecommerce__icon">
+                    <img src="https://script.viserlab.com/visermart/demo/assets/images/svg/wishlist.svg" alt="">
+                    <span class="ecommerce__is wishlist-count d-none"></span>
+                </span>
+                <span class="ecommerce__text">Wishlist</span>
+            </a>
+        </li>
+    
+            <li>
+            <a href="https://script.viserlab.com/visermart/demo/compare-products" class="ecommerce">
+                <span class="ecommerce__icon">
+                    <img src="https://script.viserlab.com/visermart/demo/assets/images/svg/compare.svg" alt="">
+                    <span class="ecommerce__is compare-count d-none"></span>
+                </span>
+                <span class="ecommerce__text">Compare</span>
+            </a>
+        </li>
+    
+    <li>
+        <a href="javascript:void(0)" class="ecommerce  user-account-btn " id="account-button" >
+            <span class="ecommerce__icon">
+                <img src="https://script.viserlab.com/visermart/demo/assets/images/svg/my_account.svg" alt="">
+            </span>
+            <span class="ecommerce__text">My Account</span>
+        </a>
+    </li>
+</ul>
+
+
+<div class="site-sidebar mobile-menu sidebar-nav d-lg-none">
+    <button type="button" class="sidebar-close-btn">
+        <i class="las la-times"></i>
+    </button>
+
+    <div class="mobile-menu-header">
+        <div class="d-block d-lg-none">
+            <div class="dropdown dropdown--lang">
+        <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <img class="dropdown-flag lazyload"
+                src="https://script.viserlab.com/visermart/demo/assets/images/language/67076f5911ee81728540505.png"
+                alt="image">
+            <span>English</span>
+        </button>
+
+        <div class="dropdown-menu">
+                                                                                <a class="dropdown-item" href="https://script.viserlab.com/visermart/demo/change/bn">
+                    <img class="dropdown-flag lazyload"
+                        src="https://script.viserlab.com/visermart/demo/assets/images/language/676d4c1f378d31735216159.png"
+                        alt="country">
+                    <span>Bangla</span>
+                </a>
+                                            <a class="dropdown-item" href="https://script.viserlab.com/visermart/demo/change/hi">
+                    <img class="dropdown-flag lazyload"
+                        src="https://script.viserlab.com/visermart/demo/assets/images/language/676d4c5f270751735216223.png"
+                        alt="country">
+                    <span>Hindi</span>
+                </a>
+                    </div>
+    </div>
+        </div>
+    </div>
+    <div class="mobile-menu-body">
+        <ul class="menu ">
+            <li><a href="https://script.viserlab.com/visermart/demo" class="">Home</a></li>
+            <li><a href="https://script.viserlab.com/visermart/demo/products" class="">Products</a></li>
+            <li><a href="https://script.viserlab.com/visermart/demo/about-us" class="">About Us</a></li>
+            <li><a href="https://script.viserlab.com/visermart/demo/categories" class="">All Categories</a></li>
+            <li><a href="https://script.viserlab.com/visermart/demo/contact" class="">Contact</a></li>
+    </ul>
+    </div>
+</div>
+
+    <main>
+            <div class="user-profile-section py-60">
+        <div class="container">
+            <div class="dashboard-wrapper">
+                <aside class="dashboard-menu">
+                    <ul>
+                        <li><a href="https://script.viserlab.com/visermart/demo/user/dashboard" class="active"> <i class="las la-home"></i>Dashboard</a></li>
+
+<li><a href="https://script.viserlab.com/visermart/demo/user/orders" class=""><i class="las la-list"></i>Orders</a></li>
+
+<li><a href="https://script.viserlab.com/visermart/demo/user/profile-setting" class=""><i class="las la-user-alt"></i>Profile</a></li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/change-password" class=""><i class="las la-key"></i>Change Password</a>
+</li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/payment/history" class=""><i class="las la-money-bill-wave"></i>Payment Log</a>
+</li>
+
+    <li>
+        <a href="https://script.viserlab.com/visermart/demo/user/product-reviews" class=""><i class="lar la-star"></i> Review Products</a>
+    </li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/shipping-address" class=""><i class="las la-map-marker-alt"></i> Shipping Address</a>
+</li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/ticket" class=""><i class="la la-ticket"></i> Support Tickets</a>
+</li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/notifications" class=""><i class="la la-bell"></i> All Notifications</a>
+</li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/logout" class="signout-btn"><i class="la la-sign-out"></i>Sign Out</a>
+</li>
+                    </ul>
+                </aside>
+
+                <div class="dashboard-content">
+                                            <div class="breadcrumb" aria-label="breadcrumb">
+                            <h6>Dashboard</h6>
+                        </div>
+                                            <div class="notice"></div>
+    <div class="row justify-content-center g-2 g-sm-3 g-md-4">
+        <div class="col-sm-6 col-xl-4 col-6">
+            <div class="dashboard-item">
+                <a href="https://script.viserlab.com/visermart/demo/user/orders" class="d-block">
+                    <span class="dashboard-icon bg--info">
+                        <i class="las la-list-ul"></i>
+                    </span>
+                    <div class="cont">
+                        <div class="dashboard-header">
+                            <h2 class="title">0</h2>
+                        </div>
+                        <p class="mb-0 dashbaord-item-name"> All Orders</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-sm-6 col-xl-4 col-6">
+            <div class="dashboard-item">
+                <a href="https://script.viserlab.com/visermart/demo/user/orders/pending">
+                    <span class="dashboard-icon bg--warning">
+                        <i class="las la-pause-circle"></i>
+                    </span>
+                    <div class="cont">
+                        <div class="dashboard-header">
+                            <h2 class="title">0</h2>
+                        </div>
+                        <p class="mb-0 dashbaord-item-name">
+                            Pending Orders                        </p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-sm-6 col-xl-4 col-6">
+            <div class="dashboard-item">
+                <a href="https://script.viserlab.com/visermart/demo/user/orders/processing" class="d-block">
+                    <span class="dashboard-icon bg--base">
+                        <i class="las la-spinner"></i>
+                    </span>
+                    <div class="cont">
+                        <div class="dashboard-header">
+                            <h2 class="title">0</h2>
+                        </div>
+                        <p class="mb-0 dashbaord-item-name"> Processing Orders</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-sm-6 col-xl-4 col-6">
+            <div class="dashboard-item">
+                <a href="https://script.viserlab.com/visermart/demo/user/orders/dispatched" class="d-block">
+                    <span class="dashboard-icon bg--primary">
+                        <i class="las la-shopping-basket"></i>
+                    </span>
+                    <div class="cont">
+                        <div class="dashboard-header">
+                            <h2 class="title">0</h2>
+                        </div>
+                        <p class="mb-0 dashbaord-item-name">Dispatched Orders</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-sm-6 col-xl-4 col-6">
+            <div class="dashboard-item">
+                <a href="https://script.viserlab.com/visermart/demo/user/orders/completed" class="d-block">
+                    <span class="dashboard-icon bg--success">
+                        <i class="las la-check-circle"></i>
+                    </span>
+                    <div class="cont">
+                        <div class="dashboard-header">
+                            <h2 class="title">0</h2>
+                        </div>
+                        <p class="mb-0 dashbaord-item-name">Order Completed</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="col-sm-6 col-xl-4 col-6">
+            <div class="dashboard-item">
+                <a href="https://script.viserlab.com/visermart/demo/user/orders/canceled">
+                    <span class="dashboard-icon bg--danger">
+                        <i class="las la-times-circle"></i>
+                    </span>
+                    <div class="cont">
+                        <div class="dashboard-header">
+                            <h2 class="title">0</h2>
+                        </div>
+                        <p class="mb-0 dashbaord-item-name"> Canceled Orders</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    </div>
+    <div class="mt-4">
+        <h5 class="title mb-3">Latest Orders</h5>
+        <table class="table payment-table table--responsive--md">
+    <thead>
+        <tr>
+            <th>Order ID</th>
+            <th>Items</th>
+            <th>Payment</th>
+            <th>Order</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+                    <tr>
+                <td class="text-muted text-center" colspan="100%">No order yet</td>
+            </tr>
+            </tbody>
+</table>
+    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </main>
+
+            <div class="site-sidebar cart-sidebar-area" id="cart-sidebar-area">
+            <button class="sidebar-close-btn"><i class="las la-times"></i></button>
+            <div class="top-content d-flex gap-2">
+                <h5 class="cart-sidebar-area__title">My Cart</h5> <a href="https://script.viserlab.com/visermart/demo/cart" class="text-muted text-decoration-underline">Cart Page</a>
+            </div>
+            <div class="cart-products cart--products"></div>
+        </div>
+    
+            <div class="site-sidebar cart-sidebar-area wishlist-sidebar" id="wish-sidebar-area">
+            <button class="sidebar-close-btn"><i class="las la-times"></i></button>
+            <div class="top-content d-flex gap-2">
+                <h5 class="cart-sidebar-area__title">My Wishlist</h5> <a href="https://script.viserlab.com/visermart/demo/wishlist" class="text-muted text-decoration-underline">Wishlist Page</a>
+            </div>
+            <div class="cart-products wish--products"></div>
+        </div>
+    
+            <div class="site-sidebar sidebar-nav" id="authSidebarMenu">
+            <button type="button" class="sidebar-close-btn"><i class="las la-times"></i></button>
+
+            <ul class="text--white login-user-menu">
+                <li><a href="https://script.viserlab.com/visermart/demo/user/dashboard" class="active"> <i class="las la-home"></i>Dashboard</a></li>
+
+<li><a href="https://script.viserlab.com/visermart/demo/user/orders" class=""><i class="las la-list"></i>Orders</a></li>
+
+<li><a href="https://script.viserlab.com/visermart/demo/user/profile-setting" class=""><i class="las la-user-alt"></i>Profile</a></li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/change-password" class=""><i class="las la-key"></i>Change Password</a>
+</li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/payment/history" class=""><i class="las la-money-bill-wave"></i>Payment Log</a>
+</li>
+
+    <li>
+        <a href="https://script.viserlab.com/visermart/demo/user/product-reviews" class=""><i class="lar la-star"></i> Review Products</a>
+    </li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/shipping-address" class=""><i class="las la-map-marker-alt"></i> Shipping Address</a>
+</li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/ticket" class=""><i class="la la-ticket"></i> Support Tickets</a>
+</li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/notifications" class=""><i class="la la-bell"></i> All Notifications</a>
+</li>
+
+<li>
+    <a href="https://script.viserlab.com/visermart/demo/user/logout" class="signout-btn"><i class="la la-sign-out"></i>Sign Out</a>
+</li>
+            </ul>
+        </div>
+    
+    <a class="scrollToTop" href="javascript:void(0)"><i class="las la-angle-up"></i></a>
+    
+    
+    <!-- Footer Section Starts Here -->
+<footer class="footer-area footer-bg ">
+    <div class="container">
+                    <div class="footer-top">
+                <div class="footer-widget widget-about">
+                                            <img src="https://script.viserlab.com/visermart/demo/assets/images/default.png"
+                            data-src="https://script.viserlab.com/visermart/demo/assets/images/frontend/footer/67715a0cd06bf1735481868.png"
+                            class="lazyload footer-logo" alt="footer-logo">
+                    
+                                            <p class="mb-0">Visermart brings you tons of products in over 20+ different categories, including men&#039;s fashion, women&#039;s fashion, baby fashion, and more.</p>
+                                    </div>
+
+                <div class="newsletter-widget text-center">
+        <div class="newsletter-widget-header">
+            <h6 class="title">SIGN UP FOR OUR NEWSLETTER</h6>
+            <p class="fs-14">Receive our latest updates about our products and promotions.</p>
+        </div>
+        <form action="#" class="subscribe-form" method="POST">
+            <input type="email" placeholder="Your Email Address..." name="email">
+            <button type="submit" class="subscribe-btn"><span>Subscribe</span> <i class="las la-paper-plane"></i></button>
+        </form>
+    </div>
+
+    
+                                    <div class="widget-contact">
+                                                    <h6 class="title">Contact Us</h6>
+                                                <ul>
+                                                            <li>
+                                    <i class="las la-map-marker"></i> Visermart, House 666, Road #5555
+                                </li>
+                            
+                                                            <li>
+                                    <a href="tel:+ (001) 001 001"><i
+                                            class="las la-phone"></i>+ (001) 001 001</a>
+                                </li>
+                                                                                        <li>
+                                    <a href="/cdn-cgi/l/email-protection#9de9f8eee9ddeef4e9f8b3fef2f0"><i
+                                            class="las la-envelope"></i><span class="__cf_email__" data-cfemail="106475636450637964753e737f7d">[email&#160;protected]</span></a>
+                                </li>
+                                                    </ul>
+                    </div>
+                            </div>
+                            <div class="footer-middle">
+                                    <div class="footer-widget widget-link">
+                        <h6 class="title">Terms &amp; Policies</h6>
+                        <ul>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/cookie-policy">Cookie Policy</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/policy/return-policy">Return Policy</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/policy/privacy-policy">Privacy Policy</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/policy/terms-and-conditions">Terms and Conditions</a></li>
+                                                    </ul>
+                    </div>
+                                    <div class="footer-widget widget-link">
+                        <h6 class="title">Site Links</h6>
+                        <ul>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo">Home</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/contact">Contact</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/offers">Offers</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/about-us">About Us</a></li>
+                                                    </ul>
+                    </div>
+                                    <div class="footer-widget widget-link">
+                        <h6 class="title">Useful Links</h6>
+                        <ul>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/user/register">Sign Up</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/user/login">Login</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/track-order">Track Order</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/faq">FAQ</a></li>
+                                                    </ul>
+                    </div>
+                                    <div class="footer-widget widget-link">
+                        <h6 class="title">Other Links</h6>
+                        <ul>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products">Products</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/categories">All Categories</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/brands">All Brands</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/wishlist">Wishlist</a></li>
+                                                    </ul>
+                    </div>
+                                    <div class="footer-widget widget-link">
+                        <h6 class="title">Top Categories</h6>
+                        <ul>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products/womens-fashion">Women&#039;s Fashion</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products/mens-fashion">Men&#039;s Fashion</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products/ethnic-wear">Ethnic Wear</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products/shoes">Shoes</a></li>
+                                                    </ul>
+                    </div>
+                                    <div class="footer-widget widget-link">
+                        <h6 class="title">Trending</h6>
+                        <ul>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products/automobile-accessories">Automobile Accessories</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products/haircare">Haircare</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products/fragrances">Fragrances</a></li>
+                                                            <li><a href="https://script.viserlab.com/visermart/demo/products/shirts">Shirts</a></li>
+                                                    </ul>
+                    </div>
+                            </div>
+                            <div class="footer-copyright">
+                <div
+                    class="copyright-area d-flex flex-wrap align-items-center  justify-content-between  gap-4 flex-wrap-reverse">
+
+                                            <div class="left">
+                                                        <p>© 2026 <a href="https://script.viserlab.com/visermart/demo">Visermart</a> All Rights Reserved.</p>
+                        </div>
+                    
+
+                                            <ul class="social-icons d-flex gap-2 flex-wrap mt-0">
+                                                            <li>
+                                    <a href="https://www.twitter.com/visermart" target="_blank">
+                                        <i class="fa-brands fa-x-twitter"></i>                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://www.instagram.com/visermart" target="_blank">
+                                        <i class="fab fa-instagram"></i>                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="https://www.linkedin.com/visermart" target="_blank">
+                                        <i class="fab fa-linkedin-in"></i>                                    </a>
+                                </li>
+                                                    </ul>
+                                                                <div class="right">
+                            <img src="https://script.viserlab.com/visermart/demo/assets/images/default.png"
+                                data-src="https://script.viserlab.com/visermart/demo/assets/images/frontend/footer/637cd4514c0c21669125201.png"
+                                class="lazyload" alt="footer">
+                        </div>
+                                    </div>
+            </div>
+            </div>
+</footer>
+<!-- Footer Section Ends Here -->
+
+<div class="modal fade" id="quickView">
+    <div class="modal-dialog modal-dialog-centered modal-xl" role="document">
+        <div class="modal-content">
+            <button type="button" class="close modal-close-btn " data-bs-dismiss="modal" aria-label="Close">
+                <i class="las la-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="ajax-loader-wrapper d-flex align-items-center justify-content-center">
+                    <div class="spinner-border" role="status">
+                        <span class="sr-only">Loading...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+                
+    
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://script.viserlab.com/visermart/demo/assets/global/js/jquery-3.7.1.min.js"></script>
+    <script src="https://script.viserlab.com/visermart/demo/assets/global/js/bootstrap.bundle.min.js"></script>
+    <script src="https://script.viserlab.com/visermart/demo/assets/templates/basic/js/jquery.validate.js"></script>
+        <script src="https://script.viserlab.com/visermart/demo/assets/templates/basic/js/main.js"></script>
+        <link href="https://script.viserlab.com/visermart/demo/assets/global/css/iziToast.min.css" rel="stylesheet">
+<link href="https://script.viserlab.com/visermart/demo/assets/global/css/iziToast_custom.css" rel="stylesheet">
+<script src="https://script.viserlab.com/visermart/demo/assets/global/js/iziToast.min.js"></script>
+
+<script>
+    "use strict";
+    const colors = {
+        success: '#28c76f',
+        error: '#eb2222',
+        warning: '#ff9f43',
+        info: '#1e9ff2',
+    }
+
+    const icons = {
+        success: 'fas fa-check-circle',
+        error: 'fas fa-times-circle',
+        warning: 'fas fa-exclamation-triangle',
+        info: 'fas fa-exclamation-circle',
+    }
+
+    const notifications = [];
+    const errors = [];
+
+
+    const triggerToaster = (status, message) => {
+        iziToast[status]({
+            title: status.charAt(0).toUpperCase() + status.slice(1),
+            message: message,
+            position: "topRight",
+            backgroundColor: '#fff',
+            icon: icons[status],
+            iconColor: colors[status],
+            progressBarColor: colors[status],
+            titleSize: '1rem',
+            messageSize: '1rem',
+            titleColor: '#474747',
+            messageColor: '#a2a2a2',
+            transitionIn: 'bounceInLeft',
+            transitionOut: 'fadeOutRight'
+        });
+    }
+
+    if (notifications.length) {
+        notifications.forEach(element => {
+            triggerToaster(element[0], element[1]);
+        });
+    }
+
+    if (errors.length) {
+        errors.forEach(error => {
+            triggerToaster('error', error);
+        });
+    }
+
+    function notify(status, message) {
+        if (typeof message == 'string') {
+            triggerToaster(status, message);
+        } else {
+            $.each(message, (i, val) => triggerToaster(status, val));
+        }
+    }
+</script>
+                <script>
+            'use strict';
+            (function($) {
+                $(document).on('submit', '.subscribe-form', function(e) {
+                    e.preventDefault();
+
+                    let data = {
+                        email: $('input[name="email"]').val(),
+                        _token: `8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3`,
+                    };
+
+                    if (!data.email) {
+                        notify('error', `The email field is required`);
+                        return false;
+                    }
+
+                    $.post("https://script.viserlab.com/visermart/demo/subscribe", data,
+                        function(response) {
+                            $('.subscribe-btn').removeAttr('disabled');
+                            if (response.status) {
+                                notify('success', response.message);
+                            } else {
+                                notify('error', response.message);
+                            }
+
+                            $('[name=email]').val('');
+                        },
+                    );
+                });
+            })
+            (jQuery)
+        </script>
+        <script>
+        (function($) {
+            "use strict";
+            $(document).on('click', '.login-trigger', function() {
+                $(".sidebar-close-btn").trigger('click');
+            });
+
+            $('.policy').on('click', function() {
+                $.get("https://script.viserlab.com/visermart/demo/cookie/accept", function(response) {
+                    $('.cookies-card').addClass('d-none');
+                });
+            });
+        })(jQuery);
+    </script>
+
+    <script>
+    'use strict';
+    const cartCountElement = $('.cartItemCount');
+    const quickViewModal = $('#quickView');
+
+    const getCartCount = () => $.get("https://script.viserlab.com/visermart/demo/cart-items-count");
+    const getCartSubtotal = () => $.get("https://script.viserlab.com/visermart/demo/cart-subtotal");
+    const getCartData = () => $.get("https://script.viserlab.com/visermart/demo/cart-shortlist");
+
+    const absoluteValue = (amount) => {
+        return Math.abs(parseFloat(amount).toFixed(2));
+    }
+
+    const setCartCount = (count = null) => {
+
+        if (count === null) {
+            getCartCount().then((response) => setCartCount(response));
+        }
+
+        if (count > 0) {
+            cartCountElement.text(count).removeClass('d-none');
+        } else {
+            cartCountElement.text(0).addClass('d-none');
+        }
+    }
+
+    const setCartSubtotal = (amount = null) => {
+        if (amount === null) {
+            getCartSubtotal().then((response) => updateSubtotal(response));
+        }
+        amount = absoluteValue(amount ?? 0);
+        updateSubtotal(amount);
+    }
+
+    const updateSubtotal = function(amount) {
+        $('.cartSubtotal').text(amount);
+    }
+
+    const setPartialCart = (cartData) => {
+        if (!cartData) {
+            getCartData().then((response) => setPartialCart(response));
+        }
+
+        $('.cart--products').html(cartData);
+        lazyload();
+    }
+
+    const getCompareData = () => {
+        $.get("https://script.viserlab.com/visermart/demo/compare-products-count").done((response) => {
+            if (response.total) {
+                $('.compare-count').text(response.total);
+                $('.compare-count').removeClass('d-none');
+            } else {
+                $('.compare-count').addClass('d-none');
+            }
+        });
+    }
+
+    const getWishlistData = () => {
+        $.get("https://script.viserlab.com/visermart/demo/wishlist-short").done((response) => {
+
+            $('.wish--products').html(response);
+            lazyload();
+        });
+    }
+
+    const getWishlistTotal = () => {
+        $.get("https://script.viserlab.com/visermart/demo/wishlist-count").done((response) => {
+            if (response > 0) {
+                $('.wishlist-count').text(response).removeClass('d-none');
+            } else {
+                $('.wishlist-count').addClass('d-none');
+            }
+        });
+    }
+
+    const removeFromCartHandler = function() {
+        const couponAmount = Number($('#couponAmount').text());
+
+        if (couponAmount > 0) {
+            notify('info', 'Applied coupon has been removed');
+            $('.couponContent').hide();
+            $('#couponAmount').text(0);
+        }
+
+        const parent = $(this).parents('.cartItem');
+        const subTotal = Number($('.cartSubtotal').first().text());
+        const thisPrice = Number(parent.find('.totalPrice').text());
+
+        const sidebarCart = $(this).parents('.cart--products');
+
+        const data = {
+            _token: `8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3`
+        };
+
+        const action = `https://script.viserlab.com/visermart/demo/remove-from-cart/${$(this).data('id')}`;
+
+        $.post(action, data,
+            function(response) {
+                if (response.status == 'success') {
+                    parent.remove();
+
+                    if (thisPrice) {
+                        $('.cartSubtotal').text((subTotal - thisPrice).toFixed(2));
+                        $('#finalTotal').text((subTotal - thisPrice).toFixed(2));
+                    }
+
+                    if ($(".cartItem").length == 0) {
+                        if (sidebarCart.length == 0) {
+                            $(".cart-container").html(`
+                            <div class="single-product-item no_data empty-cart__page">
+                                <div class="no_data-thumb text-center mb-4">
+                                    <img src="https://script.viserlab.com/visermart/demo/assets/images/empty_cart.png" alt="Empty Cart">
+                                </div>
+                                <h6>Your cart is empty</h6>
+
+                                <a href="https://script.viserlab.com/visermart/demo" class="btn btn-outline--light">Browse Products</a>
+                            </div>
+                            `);
+
+                            $('.cart-next-step').remove();
+                        } else {
+                            sidebarCart.html(`
+                            <div class="single-product-item no_data">
+                                <div class="no_data-thumb">
+                                    <img src="https://script.viserlab.com/visermart/demo/assets/images/empty_cart.png" alt="Empty Cart">
+                                </div>
+                                <h6>Your cart is empty</h6>
+                            </div>
+                            `);
+                        }
+                    }
+
+                    setCartCount(response.cartItemCount);
+                } else {
+                    notify(response.status, response.message);
+                }
+            }
+        );
+    }
+
+
+    const updateCart = (quantity, cartItem) => {
+        let couponAmount = Number($('#couponAmount').text());
+        if (couponAmount > 0) {
+            notify('info', 'Applied coupon has been removed');
+            $('#couponAmount').text(0)
+            $('.couponContent').hide();
+        }
+
+
+        let unitPrice = Number(cartItem.data().price);
+
+        const data = {
+            _token: `8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3`,
+            quantity: quantity
+        }
+
+        $.post(`https://script.viserlab.com/visermart/demo/cart-update/${cartItem.data().id}`, data,
+            function(response) {
+                if (response.status === 'error') {
+                    cartItem.find('[name=quantity]').val(response.quantity);
+                    notify('error', response.message);
+                } else {
+
+                    cartItem.find('.totalPrice').text(absoluteValue(quantity * unitPrice));
+
+                    let priceArray = $('.cartItem .totalPrice').map((i, element) => $(element).text()).get();
+                    var subtotal = priceArray.reduce((acc, element) => acc + Number(element), 0);
+
+
+                    $('.cartSubtotal').text(absoluteValue(subtotal));
+
+                    var finalAmount = subtotal - absoluteValue($('#couponAmount').text());
+
+                    $('#finalTotal').text(absoluteValue(finalAmount));
+
+                    if (quantity > 1) {
+                        cartItem.find('.qtyButton.minus').removeAttr('disabled');
+                    } else {
+                        cartItem.find('.qtyButton.minus').attr('disabled', true);
+                    }
+                }
+            }
+        );
+    }
+
+    const quantityButtonClickHandler = function() {
+        const parent = $(this).parent();
+        let qty = parent.find("input").val() * 1;
+        qty = $(this).hasClass('plus') ? ++qty : --qty;
+        qty = qty < 1 ? 1 : qty;
+
+        parent.find("input").val(qty);
+
+        if ($(this).parent().data('update') != 'no') {
+            updateCart(qty, $(this).parents('.cartItem'));
+        }
+
+        if (qty > 1) {
+            parent.find(".minus").removeAttr('disabled');
+        } else {
+            parent.find(".minus").attr('disabled', true);
+        }
+    }
+
+    const applyCouponClickHandler = () => {
+        var code = $('input[name=coupon_code]').val();
+        var subtotal = absoluteValue($('.cartSubtotal').first().text());
+
+        if (!code) {
+            notify('error', 'Coupon field is required');
+            return false;
+        }
+
+        const data = {
+            _token: `8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3`,
+            code: code,
+            subtotal: subtotal,
+            categories: null,
+        }
+
+        $.post("https://script.viserlab.com/visermart/demo/apply-coupon", data).done((response) => {
+            notify(response.status, response.message);
+            if (response.status == 'success') {
+                let couponAmount = response.amount;
+                if (couponAmount > subtotal) {
+                    couponAmount = subtotal;
+                }
+
+                $('#couponAmount').text(couponAmount);
+                $('.couponCode').text(response.coupon_code);
+                $('#finalTotal').text(absoluteValue((subtotal - couponAmount)));
+                $('[name=coupon_code]').val('');
+                $('.couponContent').removeClass('d-none').hide().show('300');
+                $('#applyCoupon').attr('disabled', true);
+            }
+        });
+    }
+
+    const couponCodeKeyHandler = (event) => {
+        if (event.keyCode == 13) {
+            applyCouponClickHandler();
+        }
+    }
+
+    const removeCouponClickHandler = () => {
+        $.post(`https://script.viserlab.com/visermart/demo/remove-coupon`, {
+            _token: `8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3`
+        }).done((response) => {
+            if (response.status == 'success') {
+                notify('success', response.success);
+                $('#finalTotal').text(absoluteValue($('.cartSubtotal').first().text()));
+                $('.couponContent').hide('slow');
+                $('input[name=coupon_code]').val('');
+                $('#applyCoupon').removeAttr('disabled');
+            }
+        });
+    }
+
+    const addToWishlistClickHandler = function() {
+        const button = $(this);
+        const productId = $(this).data('id');
+
+        let products = $(`.addToWishlist[data-id="${productId}"]`);
+
+        const data = {
+            _token: `8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3`
+        }
+
+        $.post(`https://script.viserlab.com/visermart/demo/add-to-wishlist/${productId}`, data).done((response) => {
+            if (response.status === 'success') {
+                getWishlistData();
+                getWishlistTotal();
+                $.each(products, function(i, product) {
+                    $(product).toggleClass('active');
+                });
+            }
+            notify(response.status, response.message);
+        });
+
+    }
+
+    const removeFromWishlistClickHandler = function(e) {
+
+        const id = $(this).data('id');
+        const productId = $(this).data('pid');
+        let page = $(this).data('page');
+        let parent = $(this).closest('.wishlistItem');
+
+        const data = {
+            _token: `8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3`
+        }
+
+        $.post(`https://script.viserlab.com/visermart/demo/remove-from-wishlist/${id}`, data).done((response) => {
+            if (response.status === 'success') {
+                getWishlistData();
+                getWishlistTotal();
+
+
+            } else {
+                notify(response.status, response.message);
+            }
+
+            if (productId) {
+                let products = $(`.addToWishlist[data-id="${productId}"]`);
+                $.each(products, function(i, v) {
+
+                    if ($(v).parents('.product-wishlist').find('.wishlist-label').length) {
+                        $(v).parents('.product-wishlist').find('.wishlist-label').text("Add to Wishlist")
+                    }
+
+                    if ($(v).hasClass('active')) {
+                        $(v).removeClass('active');
+                    }
+                });
+            }
+            if (page == 1) {
+                if (id == 0) {
+                    $('.wishlist-row').html(`<div class="empty-message text-center">
+        <img src="https://script.viserlab.com/visermart/demo/assets/images/empty.png" class="lazyload" alt="">
+                    <h6 class="message mt-2">Data not found</h6>
+            </div>
+`);
+                    $('.removeAllBtn').remove();
+                    lazyload();
+                } else {
+                    parent.hide(300);
+                }
+            }
+        });
+    }
+
+    const addToCompareClickHandler = function() {
+        let productId = $(this).data('id');
+        let products = $(`.addToCompare[data-id="${productId}"]`);
+
+        $.ajax({
+            url: "https://script.viserlab.com/visermart/demo/add-to-compare",
+            method: "POST",
+            data: {
+                product_id: productId,
+                _token: `8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3`
+            },
+            success: function(response) {
+                if (response.success) {
+                    getCompareData();
+
+
+                    $.each(products, function(i, product) {
+                        $(product).toggleClass('active');
+                    });
+
+                    notify('success', response.success);
+                } else {
+                    notify('error', response.error);
+                }
+            }
+        });
+    }
+
+    const quickViewClickHandler = function() {
+        $.get(`https://script.viserlab.com/visermart/demo/product/${$(this).data('product')}`).done((response) => {
+            quickViewModal.find('.modal-body').html(response);
+            console.log(response);
+
+            setBackgroundImage();
+            initImgSlider();
+            initializeXZOOM();
+        });
+        quickViewModal.modal('show');
+    }
+
+    const loadReviews = (url) => {
+
+        $.get(url).done((response) => {
+            $('#loadMoreBtn').remove();
+            $('.review-area').append(response);
+            lazyload();
+        });
+    }
+
+    const loadMoreClickHandler = function() {
+        $('#loadMoreBtn').html(`<i class="fa fa-spinner fa-spin"></i> Loading Reviews`);
+        loadReviews($(this).data('url'));
+    }
+
+
+    const quantityChangeHandler = function() {
+        const parent = $(this).parent();
+        let quantity = $(this).val();
+
+        if (quantity == '' || quantity <= 0) {
+            quantity = 1;
+            $(this).val(quantity);
+            parent.find('.minus').attr('disabled', true);
+        } else if (quantity == 1) {
+            parent.find('.minus').attr('disabled', true);
+        } else {
+            parent.find('.minus').removeAttr('disabled');
+        }
+
+        if ($(this).parent().data('update') != 'no') {
+            updateCart(quantity, $(this).parents('.cartItem'));
+        }
+    }
+
+    // add to cart handler
+    function addToCartClickHandler() {
+        let productType = $(this).data('product_type');
+        let productId = $(this).data('id');
+        let attributeValues = $(this).parents('.product-details').find('.attributeBtn.active').map((i, element) => $(element).data('attribute').id).toArray();
+
+
+        if (productType == 2 && attributeValues.length < 1) {
+            notify('error', 'Please select variants');
+            return false;
+        }
+
+        let quantity = $(this).parent().find('[name=quantity]').val();
+        if (quantity == null) {
+            notify('error', 'The quantity field is required');
+            return;
+        }
+
+        var data = {
+            _token: "8bUSrScAwe7WmgP0rOP65YfMIFY8YWZ0i3ax0Pb3",
+            attribute_values: attributeValues,
+            quantity: quantity,
+        }
+
+        let addToCartUrl = "https://script.viserlab.com/visermart/demo/add-to-cart/:id".replace(':id', productId);
+
+        $.post(addToCartUrl, data).done((response) => {
+            if (response.status == 'success') {
+                setPartialCart(response.partialCartData);
+                setCartCount(response.cartItemCount);
+                setCartSubtotal(response.cartSubtotal);
+            }
+            notify(response.status, response.message);
+        });
+    }
+
+    const setCompareWishlistAndCartData = () => {
+        $.ajax({
+            type: "GET",
+            url: "https://script.viserlab.com/visermart/demo/compare-wishlist-cart-date",
+            dataType: "JSON",
+            success: function(response) {
+                if (response.status) {
+                    let data = response.data;
+
+                    if (data.compare_products > 0) {
+                        $('.compare-count').text(data.compare_products);
+                        $('.compare-count').removeClass('d-none');
+                    } else {
+                        $('.compare-count').addClass('d-none');
+                    }
+
+                    if (data.wishlist_products > 0) {
+                        $('.wishlist-count').text(data.wishlist_products);
+                        $('.wishlist-count').removeClass('d-none');
+                    } else {
+                        $('.wishlist-count').addClass('d-none');
+                    }
+
+                    $('.cartSubtotal').text(data.cart_subtotal.toFixed(2));
+
+                    if(data.cart_products > 0) {
+                        $('.header-middle .cartItemCount').text(data.cart_products).removeClass('d-none');
+                    }else{
+                        $('.header-middle .cartItemCount').text(0).addClass('d-none');
+                    }
+
+                    $('.cartItemCount').text(data.cart_products);
+
+                } else {
+                    console.warn(response.message);
+                }
+            }
+        });
+    }
+
+    let isLoadedWishlistData = false;
+    const wishBtnClickHandler = () => {
+        if (isLoadedWishlistData) return false;
+        $.ajax({
+            type: "GET",
+            url: "https://script.viserlab.com/visermart/demo/wishlist-short",
+            success: function(response) {
+                $('.wish--products').html(response);
+                lazyload();
+                isLoadedWishlistData = true;
+            }
+        });
+    }
+
+    let isLoadedCartData = false;
+    const cartBtnClickHandler = () => {
+        if (isLoadedCartData) return false;
+        $.ajax({
+            type: "GET",
+            url: "https://script.viserlab.com/visermart/demo/cart-shortlist",
+            success: function(response) {
+                $('.cart--products').html(response);
+                lazyload();
+                isLoadedCartData = true;
+            }
+        });
+    }
+
+    $(document).on('click', '#loadMoreBtn', loadMoreClickHandler);
+    $(document).on('click', '.quickViewBtn', quickViewClickHandler);
+    $(document).on("click", ".qtyButton", quantityButtonClickHandler);
+    $(document).on('click', ' #applyCoupon', applyCouponClickHandler);
+    $(document).on('click', '.removeCart', removeFromCartHandler);
+    $(document).on('click', '.removeCoupon', removeCouponClickHandler);
+    $(document).on('click', '.addToWishlist', addToWishlistClickHandler);
+    $(document).on('click', '.removeWishlist', removeFromWishlistClickHandler);
+    $(document).on('click', '.addToCompare', addToCompareClickHandler);
+    $(document).on('change, input', '[name=quantity]', quantityChangeHandler);
+    $(document).on('keyup', '[name=coupon_code]', couponCodeKeyHandler);
+    $(document).on('click', '.addToCart', addToCartClickHandler);
+    $(document).on('click', '.wish-button', wishBtnClickHandler);
+    $(document).on('click', '.cart-button', cartBtnClickHandler);
+
+    lazyload();
+    setCompareWishlistAndCartData();
+</script>
+    
+    <script>
+  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/5fe0b9b2a8a254155ab5421d/1eq2tap1m';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+  })();
+</script>
+
+
+
+<script>
+if (window.top != window.self) {
+    document.body.innerHTML += '<div style="position:fixed;top:0;width:100%;z-index:9999999;background:#f8d7da;color:#721c24;text-align:center; padding: 20px;"><p style="font-size:20px; font-weight: bold;">You are using this website under an external iframe!!</p><p style="font-size:16px; margin-top: 20px;">for a better experience, please browse directly instead of an external iframe.</p><a href="'+window.self.location+'" target="_blank" style=" margin-top:20px; color: #fff;background-color: #dc3545; padding: 5px 10px; border-radius: 5px; text-decoration: none;">Browse Directly</a></div>';
+}
+</script>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1ME4K0RD7K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1ME4K0RD7K');
+</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0542d18bc5a94bf6b5460f8530f5a523","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+</html>

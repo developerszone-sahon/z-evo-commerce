@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রযুক্তিগত নির্দেশিকা</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50">
+    <div id="header"></div>
+
+    <div class="container mx-auto px-6 py-8">
+        <section class="gradient-bg text-white rounded-lg p-8 mb-8">
+            <h1 class="text-4xl font-bold mb-4">প্রযুক্তিগত নির্দেশিকা</h1>
+            <p class="text-xl">Robust, SEO-বান্ধব, এবং সুরক্ষিত সিস্টেম তৈরির নির্দেশিকা</p>
+        </section>
+
+        <!-- 1. Backend & Frontend Architecture -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">১. ব্যাকএন্ড এবং ফ্রন্টএন্ড স্থাপত্য পরিবর্তন</h2>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h3 class="text-xl font-semibold mb-4">ব্যাকএন্ড নাম পরিবর্তন</h3>
+                <p class="text-gray-600 mb-4">বর্তমান ব্যাকএন্ড সিস্টেমের নাম পরিবর্তন করে 'Admin' হিসেবে পুনঃনামকরণ
+                    করতে হবে।</p>
+                <div class="bg-gray-100 p-4 rounded">
+                    <code class="text-sm">Route::prefix('admin')->group(function () { ... });</code>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h3 class="text-xl font-semibold mb-4">ফ্রন্টএন্ড উন্নয়ন</h3>
+                <ul class="list-disc pl-6 space-y-2">
+                    <li>Laravel স্ট্যান্ডার্ড মেনে তৈরি করতে হবে</li>
+                    <li>ব্লেড টেমপ্লেটিং ব্যবহার করতে হবে</li>
+                    <li>কম্পোনেন্ট স্ট্রাকচার অনুসরণ করতে হবে</li>
+                    <li>MVC আর্কিটেকচার কঠোরভাবে অনুসরণ করতে হবে</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">সম্পদ ব্যবস্থাপনা</h3>
+                <div class="bg-gray-900 text-green-400 p-4 rounded">
+                    <pre>public/css/
+public/js/
+public/build/ (Laravel Mix/Vite)
+resources/css/
+resources/js/</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Image & Error Handling -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">২. ইমেজ এবং এরর হ্যান্ডেলিং</h2>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h3 class="text-xl font-semibold mb-4">ফলব্যাক ইমেজ</h3>
+                <div class="bg-gray-900 text-green-400 p-4 rounded">
+                    <pre>@if(file_exists($product->image))
+    &lt;img src="{{ $product->image }}"&gt;
+@else
+    &lt;img src="{{ asset('images/placeholder.jpg') }}"&gt;
+@endif</pre>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">এরর হ্যান্ডেলিং</h3>
+                <div class="bg-gray-900 text-green-400 p-4 rounded">
+                    <pre>try {
+    // Database operations
+} catch (Exception $e) {
+    Log::error($e->getMessage());
+    return back()->with('error', 'Something went wrong');
+}</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SEO & Layout Structure -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">৩. SEO এবং লেআউট কাঠামো</h2>
+
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h3 class="text-xl font-semibold mb-4">SEO-বান্ধব কাঠামো</h3>
+                <div class="bg-gray-900 text-green-400 p-4 rounded">
+                    <pre>&lt;meta property="og:title" content="{{ $meta_title }}"&gt;
+&lt;meta property="og:description" content="{{ $meta_description }}"&gt;
+&lt;meta property="og:image" content="{{ $meta_image }}"&gt;
+&lt;meta property="og:url" content="{{ url()->current() }}"&gt;</pre>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">মেইন লেআউট</h3>
+                <div class="bg-gray-900 text-green-400 p-4 rounded">
+                    <pre>@extends('layouts.app')
+
+@section('title', $page_title)
+@section('meta_description', $meta_description)
+
+@section('content')
+    // Page content
+@endsection</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Security & Optimization -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">৪. সিস্টেম সিকিউরিটি এবং অপটিমাইজেশন</h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4">সিকিউরিটি স্ক্যানিং</h3>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li>XSS প্রতিরোধ</li>
+                        <li>CSRF টোকেন</li>
+                        <li>SQL ইনজেকশন প্রতিরোধ</li>
+                        <li>সেশন হাইজ্যাকিং প্রতিরোধ</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-4">কোড অপটিমাইজেশন</h3>
+                    <ul class="list-disc pl-6 space-y-2">
+                        <li>অপ্রয়োজনীয় লুপ হ্রাস</li>
+                        <li>ডাটাবেস কোয়েরি অপ্টিমাইজেশন</li>
+                        <li>ক্যাশিং বাস্তবায়ন</li>
+                        <li>DRY নীতি অনুসরণ</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Token Management -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold mb-6">টোকেন ম্যানেজমেন্ট সমাধান</h2>
+
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-xl font-semibold mb-4">ক্যাটাগরি প্রোডাক্ট আপলোড/এডিট</h3>
+                <div class="bg-gray-900 text-green-400 p-4 rounded">
+                    <pre>// Controller
+public function store(Request $request)
+{
+    $validated = $request->validate([
+        'title' => 'required|max:255',
+        'description' => 'required',
+        'meta_title' => 'nullable|max:255',
+        'meta_description' => 'nullable|max:500'
+    ]);
+    
+    // Store product with meta data
+    $product = Product::create($validated);
+    
+    return redirect()->route('products.index')
+        ->with('success', 'Product created successfully');
+}</pre>
+                </div>
+
+                <div class="mt-4 p-4 bg-blue-50 rounded">
+                    <h4 class="font-semibold mb-2">মেটা ডাটা ইনক্লুশন:</h4>
+                    <ul class="text-sm space-y-1">
+                        <li>• মেটা টাইটেল ইনপুট ফিল্ড</li>
+                        <li>• মেটা ডেসক্রিপশন টেক্সটএরিয়া</li>
+                        <li>• অ্যাডমিন প্যানেল থেকে নিয়ন্ত্রণ</li>
+                        <li>• অটোমেটিক SEO জেনারেশন</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="js/components.js"></script>
+    <script>
+        loadComponent('header', 'components/header.html');
+        loadComponent('footer', 'components/footer.html');
+    </script>
+</body>
+
+</html>
